@@ -1,7 +1,7 @@
 {
  "rescan": "2026-12-01",
  "as_of": "2026-11-30",
- "run": "2026-12-01T09:58+00:00",
+ "run": "2026-12-01T16:08+00:00",
  "stages": {
   "BLKB": "ABOVE",
   "DXC": "ABOVE",
@@ -156,12 +156,12 @@
  },
  "record": {
   "snapshots": {
-   "resolved": 130,
-   "open": 3769,
-   "hit_rate": 0.623,
-   "hit_rate_ready80": 0.692,
-   "n_ready80": 26,
-   "auc": 0.489
+   "resolved": 106,
+   "open": 3793,
+   "hit_rate": 0.604,
+   "hit_rate_ready80": 0.636,
+   "n_ready80": 22,
+   "auc": 0.466
   },
   "triggers": {
    "resolved": 1,

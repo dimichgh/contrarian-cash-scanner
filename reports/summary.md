@@ -1,9 +1,6 @@
 Breakout monitor · close of 2026-11-30 · engine v9
 
-3 new signals:
-▲ TRIGGERED (strong) SIG $113.30: closed 2.8% above the 50-day average ($110.18), volume 1.8x its average; stop $97.26, target $139.55 · quality 77, readiness 45
-◆ SETUP LULU $101.06: 1.2% under the trigger level $102.24 (50-day average), lows held 37 sessions; if it triggers there: stop $89.15, target $123.71 · readiness 82
-◆ SETUP HRB $46.02: 2.1% under the trigger level $47.02 (50-day average), lows held 120 sessions; if it triggers there: stop $42.98, target $53.65 · readiness 62
+No new session since the last run.
 
 Nearest the trigger: LDOS +2.0% vs $128.21 (readiness 83), LULU -1.2% vs $102.24 (readiness 82), OTEX -2.7% vs $24.51 (readiness 77), DECK +0.9% vs $82.66 (readiness 69), T +0.7% vs $22.95 (readiness 68), GAP +5.1% vs $22.10 (readiness 67), HRB -2.1% vs $47.02 (readiness 62), CTSH +1.8% vs $62.25 (readiness 60)
 Highest readiness: INFY 98 (above), TDC 92 (above), ACN 89 (above), ZTS 89 (above), SONY 88 (above), BLKB 86 (above), DXC 86 (above), LDOS 83 (triggered)
@@ -12,15 +9,12 @@ Open trades: SIG +0.0% in 0d (quality 77 strong, S&P +0.0%, best +0.0%; stop $97
 Closed this week: MAT timed out -6.7% on Nov 27, CHTR hit target +22.3% on Nov 27
 
 Watchlist: 119 names · triggered 11 · setup 5 · target 10 · running 14 · retest 7 · above 10 · basing 22 · failed 13 · falling 27
-Added: YPF, VALE, HRB, ZG, BKNG, ERO, MBLY
-Dropped: SNDK, SNN
 No price data: UDMY
 Engine: readiness AUC 0.516 on the held-out year (expert prior alone 0.520); trigger: close above the 50-day average, after 5+ of the prior 20 sessions below it; strong when trigger quality is 67+ — 31% reached their target before their stop vs 31% for any day (10484 past triggers)
 Trigger quality: AUC 0.548 on the held-out year's 2332 triggers; the 506 at quality 67+ hit target 36% of the time (avg +1.6%) vs 33% for all of them.
 Past triggers that hit target took a median 19 sessions (middle half 12–28); stops came in a median 13. 31% hit target, 47% stopped, 23% timed out.
 Live triggers so far: 51: 9 hit target, 14 stopped out, 0 timed out, 28 open; closed ones averaged +1.7%.
-Prices: 319 update, 15 download, 1 missing
-Engine re-fit: v8 → v9 (new weights)
-Backtest page rebuilt: 4419 trades since 2022-11-30
+Prices: 120 update, 1 missing
+No new session since 2026-11-30; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
