@@ -508,7 +508,7 @@
   },
   "scan_rank": 35,
   "scanned": "2026-12-01",
-  "hold": true
+  "hold": false
  },
  "BILL": {
   "ticker": "BILL",
@@ -1756,7 +1756,7 @@
    "entry": 12.15,
    "note": "Chairman bought, quants long; base $17–18"
   },
-  "hold": true,
+  "hold": false,
   "name": "Ford Motor Company",
   "sector": "Consumer Durables",
   "thesis": {
