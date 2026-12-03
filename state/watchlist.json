@@ -812,7 +812,7 @@
   },
   "scan_rank": null,
   "scanned": "2026-11-24",
-  "hold": true,
+  "hold": false,
   "missed_on": "2026-12-01"
  },
  "CHTR": {
@@ -2576,7 +2576,7 @@
   },
   "scan_rank": 81,
   "scanned": "2026-12-01",
-  "hold": true,
+  "hold": false,
   "missed_on": "2026-12-01"
  },
  "KGC": {
