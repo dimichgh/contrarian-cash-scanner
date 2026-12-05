@@ -99,7 +99,7 @@
   },
   "scan_rank": 167,
   "scanned": "2026-12-01",
-  "hold": true,
+  "hold": false,
   "missed_on": "2026-12-01"
  },
  "ACN": {
@@ -2280,7 +2280,7 @@
   },
   "scan_rank": 21,
   "scanned": "2026-12-01",
-  "hold": false
+  "hold": true
  },
  "GSK": {
   "ticker": "GSK",
@@ -2381,7 +2381,7 @@
   },
   "scan_rank": 61,
   "scanned": "2026-12-01",
-  "hold": false,
+  "hold": true,
   "dropped": "2026-11-10",
   "readded": "2026-12-01"
  },
@@ -3233,7 +3233,7 @@
   },
   "scan_rank": 163,
   "scanned": "2026-12-01",
-  "hold": false,
+  "hold": true,
   "missed_on": "2026-12-01"
  },
  "NTES": {
