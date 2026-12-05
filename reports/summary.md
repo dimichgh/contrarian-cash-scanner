@@ -1,15 +1,6 @@
 Breakout monitor · close of 2026-12-04 · engine v9
 
-9 new signals:
-▲ TRIGGERED (strong) HRB $49.08: closed 3.8% above the 50-day average ($47.28), volume 1.4x its average; stop $44.91, target $55.90 · quality 98, readiness 51
-▲ TRIGGERED (strong) GNTX $20.49: closed 0.1% above the 50-day average ($20.46), volume 1.0x its average; stop $19.25, target $22.52 · quality 80, readiness 11
-△ TRIGGERED (weak: quality under the learned bar) NTCT $36.80: closed 0.3% above the 50-day average ($36.68), volume 1.5x its average; stop $32.52, target $43.81 · quality 22, readiness 8
-◆ SETUP ACI $12.40: 2.3% under the trigger level $12.69 (50-day average), lows held 93 sessions; if it triggers there: stop $11.56, target $14.53 · readiness 67
-◆ SETUP IT $189.74: 3.6% under the trigger level $196.81 (50-day average), lows held 116 sessions; if it triggers there: stop $173.39, target $234.99 · readiness 51
-● RUNNING OGC $27.00: move confirmed: 5 sessions after the trigger, 2.3% above the $26.39 level (+1.9% from the entry), 50-day average falling 2.5%/2wk · readiness 68
-● RUNNING MTCH $41.96: move confirmed: 5 sessions after the trigger, 0.9% above the $41.57 level (-1.4% from the entry), 50-day average falling 0.7%/2wk · readiness 50
-● RUNNING LTM $48.75: move confirmed: 5 sessions after the trigger, 1.2% above the $48.19 level (-1.3% from the entry), 50-day average falling 1.4%/2wk · readiness 36
-● RUNNING PINS $20.84: move confirmed: 5 sessions after the trigger, 4.8% above the $19.88 level (+2.6% from the entry), 50-day average rising 0.9%/2wk · readiness 19
+No new session since the last run.
 
 Nearest the trigger: ACI -2.3% vs $12.69 (readiness 67), BP -4.0% vs $46.06 (readiness 56), HRB +3.8% vs $47.28 (readiness 51), IT -3.6% vs $196.81 (readiness 51), RNG -2.9% vs $76.25 (readiness 45), SBLK -0.2% vs $28.28 (readiness 45), TLK -3.9% vs $11.80 (readiness 17), GNTX +0.1% vs $20.46 (readiness 11)
 Highest readiness: INFY 94 (above), TDC 86 (above), SONY 85 (above), ZTS 85 (above), ACN 82 (above), DXC 82 (above), LULU 77 (above), BLKB 75 (above)
@@ -24,5 +15,6 @@ Trigger quality: AUC 0.548 on the held-out year's 2332 triggers; the 506 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–28); stops came in a median 13. 31% hit target, 47% stopped, 23% timed out.
 Live triggers so far: 54: 9 hit target, 16 stopped out, 1 timed out, 28 open; closed ones averaged +0.9%.
 Prices: 120 update, 1 missing
+No new session since 2026-12-04; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
