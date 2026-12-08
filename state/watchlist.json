@@ -4,103 +4,101 @@
   "added": "2026-11-03",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 0,
   "name": "Alcoa Corporation",
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.9,
+   "score": 62.3,
    "tier": "B",
    "checks": 5,
    "timing": "Near lows",
-   "fcf": 9.2,
+   "fcf": 9.3,
    "shy": 1.1,
    "pe": 5.3,
-   "dd": -56.8,
-   "up": 50.4,
+   "dd": -57.2,
+   "up": 51.0,
    "nd": 0.0,
    "why": [
-    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 5.3 vs sector median 12.8",
-    "57% below 52w high, 10% above 52w low",
-    "Analysts: 5 Hold / 8 Buy / 0 Sell, avg target +50%"
+    "FCF yield 9.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 5.3 vs sector median 13.2",
+    "57% below 52w high, 9% above 52w low",
+    "Analysts: 5 Hold / 8 Buy / 0 Sell, avg target +51%"
    ],
-   "risk": [
-    "High beta 1.52"
-   ]
+   "risk": []
   },
-  "scan_rank": 94,
-  "scanned": "2026-12-01",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 61,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "ABEV": {
   "ticker": "ABEV",
   "added": "2026-11-03",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Ambev SA Sponsored ADR",
   "sector": "Consumer Non-Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.3,
+   "score": 58.1,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 10.5,
-   "shy": 6.8,
-   "pe": 14.8,
-   "dd": -17.7,
-   "up": 6.8,
+   "fcf": 10.6,
+   "shy": 6.9,
+   "pe": 14.7,
+   "dd": -18.0,
+   "up": 7.2,
    "nd": -0.7,
    "why": [
-    "FCF yield 10.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.8%/yr to holders (dividend 6.1% + buyback 0.7%)",
-    "EV/EBITDA 7.8 vs sector median 11.6"
+    "FCF yield 10.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 6.9%/yr to holders (dividend 6.2% + buyback 0.7%)",
+    "EV/EBITDA 7.8 vs sector median 11.2"
    ],
    "risk": []
   },
-  "scan_rank": 105,
-  "scanned": "2026-12-01",
+  "scan_rank": 104,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "ACI": {
   "ticker": "ACI",
   "added": "2026-09-29",
   "source": "scan",
-  "status": "active",
-  "misses": 8,
+  "status": "dropped",
+  "misses": 9,
   "name": "Albertsons Companies, Inc.",
   "sector": "Retail Trade",
   "exchange": "NYSE",
   "thesis": {
-   "score": 53.0,
+   "score": 51.5,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 8.8,
-   "shy": 18.6,
-   "pe": 7.1,
-   "dd": -34.8,
-   "up": 16.0,
+   "fcf": 8.5,
+   "shy": 18.5,
+   "pe": 7.3,
+   "dd": -32.5,
+   "up": 12.1,
    "nd": 3.7,
    "why": [
-    "FCF yield 8.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 18.6%/yr to holders (dividend 5.4% + buyback 13.2%)",
-    "Fwd P/E 7.1 vs sector median 17.4",
-    "35% below 52w high, 13% above 52w low",
-    "5-year return -65% — long capitulation"
+    "FCF yield 8.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 18.5%/yr to holders (dividend 5.3% + buyback 13.2%)",
+    "Fwd P/E 7.3 vs sector median 17.2",
+    "33% below 52w high, 17% above 52w low",
+    "5-year return -66% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.7x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 167,
-  "scanned": "2026-12-01",
+  "scan_rank": 193,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08",
+  "dropped": "2026-12-08"
  },
  "ACN": {
   "ticker": "ACN",
@@ -112,27 +110,27 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.1,
+   "score": 63.1,
    "tier": "B",
-   "checks": 6,
+   "checks": 5,
    "timing": "Mid-range",
-   "fcf": 8.2,
-   "shy": 7.0,
-   "pe": 16.3,
-   "dd": -18.1,
-   "up": 1.1,
+   "fcf": 7.9,
+   "shy": 6.8,
+   "pe": 17.0,
+   "dd": -14.8,
+   "up": -1.8,
    "nd": 0.0,
    "why": [
-    "FCF yield 8.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.0%/yr to holders (dividend 2.8% + buyback 4.2%)",
-    "Fwd P/E 16.3 vs sector median 21.7",
-    "5-year return -34% — long capitulation",
+    "FCF yield 7.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 6.8%/yr to holders (dividend 2.6% + buyback 4.2%)",
+    "Fwd P/E 17.0 vs sector median 22.1",
+    "5-year return -33% — long capitulation",
     "Insiders bought $3.2M on the open market (last 90d, 2 buyer(s))"
    ],
    "risk": []
   },
-  "scan_rank": 38,
-  "scanned": "2026-12-01",
+  "scan_rank": 49,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "ADBE": {
@@ -145,27 +143,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 67.2,
+   "score": 69.0,
    "tier": "B",
    "checks": 6,
-   "timing": "Mid-range",
-   "fcf": 12.0,
+   "timing": "Still falling",
+   "fcf": 12.7,
    "shy": 6.3,
-   "pe": 9.2,
-   "dd": -37.6,
-   "up": 16.0,
+   "pe": 8.8,
+   "dd": -40.7,
+   "up": 20.0,
    "nd": 0.1,
    "why": [
-    "FCF yield 12.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 12.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 6.3%/yr to holders (dividend 0.0% + buyback 6.3%)",
-    "Fwd P/E 9.2 vs sector median 21.7",
-    "38% below 52w high, 19% above 52w low",
+    "Fwd P/E 8.8 vs sector median 22.1",
+    "41% below 52w high, 13% above 52w low",
     "5-year return -67% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 18,
-  "scanned": "2026-12-01",
+  "scan_rank": 10,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "ADT": {
@@ -178,28 +176,28 @@
   "sector": "Commercial Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 60.8,
+   "score": 60.6,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 24.0,
-   "shy": 10.8,
+   "fcf": 23.9,
+   "shy": 10.7,
    "pe": 10.7,
-   "dd": -1.0,
-   "up": 1.0,
+   "dd": -0.7,
+   "up": 0.7,
    "nd": 2.6,
    "why": [
-    "FCF yield 24.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 10.8%/yr to holders (dividend 2.2% + buyback 8.5%)",
-    "Fwd P/E 10.7 vs sector median 16.2",
+    "FCF yield 23.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 10.7%/yr to holders (dividend 2.2% + buyback 8.5%)",
+    "Fwd P/E 10.7 vs sector median 16.3",
     "Short interest -53% over ~6 weeks — shorts leaving"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 2.6x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 65,
-  "scanned": "2026-12-01",
+  "scan_rank": 71,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "AEO": {
@@ -207,67 +205,68 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 3,
   "name": "American Eagle Outfitters, Inc.",
   "sector": "Retail Trade",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.7,
+   "score": 59.1,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 9.3,
-   "shy": 12.7,
-   "pe": 10.1,
-   "dd": -22.9,
-   "up": -12.5,
+   "fcf": 8.6,
+   "shy": 12.8,
+   "pe": 9.1,
+   "dd": -29.5,
+   "up": -1.8,
    "nd": 2.4,
    "why": [
-    "FCF yield 9.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 12.7%/yr to holders (dividend 2.3% + buyback 10.4%)",
-    "Fwd P/E 10.1 vs sector median 17.4",
-    "23% below 52w high, 56% above 52w low",
-    "Beat EPS by 257% yet stock moved -15.6% — capitulation signature"
+    "FCF yield 8.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 12.8%/yr to holders (dividend 2.4% + buyback 10.4%)",
+    "Fwd P/E 9.1 vs sector median 17.2",
+    "29% below 52w high, 42% above 52w low",
+    "Beat EPS by 5% yet stock moved -7.3% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 100,
-  "scanned": "2026-12-01",
+  "scan_rank": 92,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "AGX": {
   "ticker": "AGX",
   "added": "2026-11-17",
   "source": "scan",
-  "status": "active",
-  "misses": 2,
+  "status": "dropped",
+  "misses": 3,
   "name": "Argan, Inc.",
   "sector": "Industrial Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.2,
+   "score": 59.4,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 13.2,
+   "fcf": 13.7,
    "shy": 0.7,
-   "pe": 22.5,
-   "dd": -63.4,
-   "up": 79.5,
-   "nd": -5.5,
+   "pe": 21.1,
+   "dd": -62.4,
+   "up": 72.1,
+   "nd": -5.4,
    "why": [
-    "FCF yield 13.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "63% below 52w high, 17% above 52w low",
-    "Analysts: 3 Hold / 4 Buy / 0 Sell, avg target +80%",
+    "FCF yield 13.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "62% below 52w high, 20% above 52w low",
+    "Analysts: 3 Hold / 4 Buy / 0 Sell, avg target +72%",
     "Short interest -31% over ~6 weeks — shorts leaving"
    ],
    "risk": []
   },
-  "scan_rank": 89,
-  "scanned": "2026-12-01",
+  "scan_rank": 87,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08",
+  "dropped": "2026-12-08"
  },
  "ALB": {
   "ticker": "ALB",
@@ -279,27 +278,27 @@
   "sector": "Process Industries",
   "exchange": "NYSE",
   "thesis": {
-   "score": 66.5,
+   "score": 65.4,
    "tier": "B",
    "checks": 5,
-   "timing": "Still falling",
-   "fcf": 14.8,
-   "shy": 2.0,
-   "pe": 7.7,
-   "dd": -62.7,
-   "up": 59.9,
+   "timing": "Near lows",
+   "fcf": 14.5,
+   "shy": 1.9,
+   "pe": 8.0,
+   "dd": -61.8,
+   "up": 55.6,
    "nd": 0.1,
    "why": [
-    "FCF yield 14.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 7.7 vs sector median 16.0",
-    "63% below 52w high, 8% above 52w low",
-    "5-year return -70% — long capitulation",
-    "Analysts: 7 Hold / 15 Buy / 0 Sell, avg target +60%"
+    "FCF yield 14.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 8.0 vs sector median 15.8",
+    "62% below 52w high, 11% above 52w low",
+    "5-year return -67% — long capitulation",
+    "Analysts: 6 Hold / 15 Buy / 0 Sell, avg target +56%"
    ],
    "risk": []
   },
-  "scan_rank": 22,
-  "scanned": "2026-12-01",
+  "scan_rank": 33,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "ALGN": {
@@ -307,31 +306,32 @@
   "added": "2026-10-13",
   "source": "scan",
   "status": "active",
-  "misses": 7,
+  "misses": 8,
   "name": "Align Technology, Inc.",
   "sector": "Health Technology",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 54.7,
+   "score": 56.5,
    "tier": "C",
    "checks": 4,
    "timing": "Turning up",
-   "fcf": 5.3,
+   "fcf": 5.5,
    "shy": 3.4,
-   "pe": 14.5,
-   "dd": -19.3,
-   "up": 14.5,
+   "pe": 14.0,
+   "dd": -22.1,
+   "up": 18.5,
    "nd": -1.0,
    "why": [
-    "Fwd P/E 14.5 vs sector median 22.0",
-    "5-year return -74% — long capitulation"
+    "Fwd P/E 14.0 vs sector median 22.2",
+    "22% below 52w high, 13% above 52w low",
+    "5-year return -76% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 141,
-  "scanned": "2026-12-01",
+  "scan_rank": 121,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "AOS": {
   "ticker": "AOS",
@@ -378,22 +378,22 @@
   "sector": "Producer Manufacturing",
   "exchange": "NYSE",
   "thesis": {
-   "score": 69.6,
+   "score": 70.2,
    "tier": "B",
    "checks": 5,
    "timing": "Near lows",
-   "fcf": 31.6,
+   "fcf": 32.4,
    "shy": 9.5,
-   "pe": 6.6,
-   "dd": -52.0,
-   "up": 48.5,
+   "pe": 6.5,
+   "dd": -53.1,
+   "up": 52.1,
    "nd": 2.0,
    "why": [
-    "FCF yield 31.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 32.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 9.5%/yr to holders (dividend 0.0% + buyback 9.5%)",
-    "Fwd P/E 6.6 vs sector median 19.0",
-    "52% below 52w high, 7% above 52w low",
-    "5-year return -73% — long capitulation"
+    "Fwd P/E 6.5 vs sector median 18.8",
+    "53% below 52w high, 5% above 52w low",
+    "5-year return -74% — long capitulation"
    ],
    "risk": [
     "Revenue shrinking -17.1% y/y — value-trap risk",
@@ -401,7 +401,7 @@
    ]
   },
   "scan_rank": 8,
-  "scanned": "2026-12-01",
+  "scanned": "2026-12-08",
   "hold": false
  },
  "AUPH": {
@@ -409,7 +409,7 @@
   "added": "2026-10-13",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Aurinia Pharmaceuticals Inc.",
   "sector": "Health Technology",
   "exchange": "NASDAQ",
@@ -436,43 +436,43 @@
   "scan_rank": null,
   "scanned": "2026-11-24",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "B": {
   "ticker": "B",
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Barrick Mining Corporation",
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.7,
+   "score": 57.4,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 9.0,
-   "shy": 5.5,
-   "pe": 10.3,
-   "dd": -34.7,
-   "up": 38.7,
+   "fcf": 8.8,
+   "shy": 5.4,
+   "pe": 10.6,
+   "dd": -33.2,
+   "up": 35.5,
    "nd": -0.1,
    "why": [
-    "FCF yield 9.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.5%/yr to holders (dividend 2.5% + buyback 3.0%)",
-    "EV/EBITDA 5.1 vs sector median 7.4",
-    "35% below 52w high, 14% above 52w low",
-    "Analysts: 2 Hold / 5 Buy / 0 Sell, avg target +39%"
+    "FCF yield 8.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.4%/yr to holders (dividend 2.4% + buyback 3.0%)",
+    "EV/EBITDA 5.2 vs sector median 7.7",
+    "33% below 52w high, 17% above 52w low",
+    "Analysts: 2 Hold / 5 Buy / 0 Sell, avg target +35%"
    ],
    "risk": [
-    "High beta 1.72"
+    "High beta 1.62"
    ]
   },
-  "scan_rank": 102,
-  "scanned": "2026-12-01",
+  "scan_rank": 110,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "BBWI": {
   "ticker": "BBWI",
@@ -484,30 +484,31 @@
   "sector": "Retail Trade",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.3,
+   "score": 67.4,
    "tier": "B",
    "checks": 5,
-   "timing": "Mid-range",
-   "fcf": 24.6,
-   "shy": 11.2,
-   "pe": 7.0,
-   "dd": -25.0,
-   "up": 15.7,
+   "timing": "Still falling",
+   "fcf": 27.0,
+   "shy": 11.4,
+   "pe": 6.4,
+   "dd": -31.7,
+   "up": 24.2,
    "nd": 3.3,
    "why": [
-    "FCF yield 24.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 11.2%/yr to holders (dividend 4.3% + buyback 6.9%)",
-    "Fwd P/E 7.0 vs sector median 17.4",
-    "25% below 52w high, 19% above 52w low",
-    "5-year return -75% — long capitulation"
+    "FCF yield 27.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 11.4%/yr to holders (dividend 4.4% + buyback 6.9%)",
+    "Fwd P/E 6.4 vs sector median 17.2",
+    "32% below 52w high, 8% above 52w low",
+    "5-year return -77% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.3x (author's CMCSA trigger was 2.9x)",
-    "Revenue shrinking -2.2% y/y — value-trap risk"
+    "Revenue shrinking -2.2% y/y — value-trap risk",
+    "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
    ]
   },
-  "scan_rank": 35,
-  "scanned": "2026-12-01",
+  "scan_rank": 17,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "BILL": {
@@ -520,26 +521,26 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 54.2,
+   "score": 54.4,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
    "fcf": 6.7,
    "shy": 10.6,
-   "pe": 15.1,
-   "dd": -6.8,
-   "up": 3.3,
+   "pe": 14.9,
+   "dd": -7.5,
+   "up": 4.1,
    "nd": 0.6,
    "why": [
     "FCF yield 6.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 10.6%/yr to holders (dividend 0.0% + buyback 10.6%)",
-    "Fwd P/E 15.1 vs sector median 21.7",
-    "5-year return -79% — long capitulation"
+    "Fwd P/E 14.9 vs sector median 22.1",
+    "5-year return -75% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 150,
-  "scanned": "2026-12-01",
+  "scan_rank": 148,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-10",
   "dropped": "2026-11-10"
@@ -554,27 +555,27 @@
   "sector": "Consumer Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 60.2,
+   "score": 60.5,
    "tier": "B",
-   "checks": 5,
+   "checks": 6,
    "timing": "Near lows",
-   "fcf": 8.3,
+   "fcf": 8.4,
    "shy": 4.3,
-   "pe": 14.3,
-   "dd": -32.1,
-   "up": 43.3,
+   "pe": 14.2,
+   "dd": -32.7,
+   "up": 44.5,
    "nd": 0.4,
    "why": [
-    "FCF yield 8.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 8.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.3%/yr to holders (dividend 1.1% + buyback 3.2%)",
-    "Fwd P/E 14.3 vs sector median 18.7",
-    "32% below 52w high, 4% above 52w low",
-    "Analysts: 7 Hold / 28 Buy / 0 Sell, avg target +43%"
+    "Fwd P/E 14.2 vs sector median 19.5",
+    "33% below 52w high, 4% above 52w low",
+    "Analysts: 7 Hold / 28 Buy / 0 Sell, avg target +45%"
    ],
    "risk": []
   },
-  "scan_rank": 72,
-  "scanned": "2026-12-01",
+  "scan_rank": 74,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "BLKB": {
@@ -582,70 +583,72 @@
   "added": "2026-10-13",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "Blackbaud, Inc.",
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 61.4,
-   "tier": "B",
-   "checks": 5,
+   "score": 55.2,
+   "tier": "C",
+   "checks": 3,
    "timing": "Mid-range",
-   "fcf": 14.1,
+   "fcf": 14.2,
    "shy": 5.2,
-   "pe": 10.0,
-   "dd": -19.4,
-   "up": 7.6,
-   "nd": 1.9,
+   "pe": 9.9,
+   "dd": -19.6,
+   "up": 8.0,
+   "nd": 3.3,
    "why": [
-    "FCF yield 14.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 14.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.2%/yr to holders (dividend 0.0% + buyback 5.2%)",
-    "Fwd P/E 10.0 vs sector median 21.7",
-    "5-year return -31% — long capitulation",
-    "Short interest -32% over ~6 weeks — shorts leaving"
+    "Fwd P/E 9.9 vs sector median 22.1",
+    "5-year return -31% — long capitulation"
    ],
-   "risk": []
+   "risk": [
+    "Leverage: net debt/EBITDA 3.3x (author's CMCSA trigger was 2.9x)"
+   ]
   },
-  "scan_rank": 60,
-  "scanned": "2026-12-01",
+  "scan_rank": 138,
+  "scanned": "2026-12-08",
   "hold": false,
   "dropped": "2026-11-03",
-  "readded": "2026-11-17"
+  "readded": "2026-11-17",
+  "missed_on": "2026-12-08"
  },
  "BP": {
   "ticker": "BP",
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "BP PLC Sponsored ADR",
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 57.7,
+   "score": 56.9,
    "tier": "B",
-   "checks": 6,
+   "checks": 5,
    "timing": "Mid-range",
-   "fcf": 20.6,
+   "fcf": 20.4,
    "shy": 7.6,
-   "pe": 4.9,
-   "dd": -15.4,
-   "up": 30.9,
+   "pe": 5.0,
+   "dd": -13.6,
+   "up": 26.8,
    "nd": 0.5,
    "why": [
-    "FCF yield 20.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 20.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 7.6%/yr to holders (dividend 4.6% + buyback 3.0%)",
-    "Fwd P/E 4.9 vs sector median 7.7",
-    "Analysts: 7 Hold / 8 Buy / 1 Sell, avg target +31%"
+    "Fwd P/E 5.0 vs sector median 7.6",
+    "Analysts: 6 Hold / 8 Buy / 1 Sell, avg target +27%"
    ],
    "risk": [
     "Short interest rising 54%"
    ]
   },
-  "scan_rank": 112,
-  "scanned": "2026-12-01",
+  "scan_rank": 114,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "BVN": {
   "ticker": "BVN",
@@ -657,29 +660,29 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.3,
-   "tier": "B",
-   "checks": 6,
-   "timing": "Still falling",
-   "fcf": 13.2,
-   "shy": 1.9,
-   "pe": 5.2,
-   "dd": -51.8,
-   "up": 76.3,
+   "score": 65.3,
+   "tier": "A",
+   "checks": 7,
+   "timing": "Mid-range",
+   "fcf": 15.8,
+   "shy": 1.8,
+   "pe": 5.4,
+   "dd": -50.3,
+   "up": 59.3,
    "nd": -0.3,
    "why": [
-    "FCF yield 13.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 5.2 vs sector median 12.8",
-    "52% below 52w high, 14% above 52w low",
-    "Analysts: 2 Hold / 3 Buy / 0 Sell, avg target +76%",
+    "FCF yield 15.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 5.4 vs sector median 13.2",
+    "50% below 52w high, 17% above 52w low",
+    "Analysts: 3 Hold / 2 Buy / 0 Sell, avg target +59%",
     "Short interest -19% over ~6 weeks — shorts leaving"
    ],
    "risk": [
-    "High beta 1.71"
+    "High beta 1.69"
    ]
   },
   "scan_rank": 36,
-  "scanned": "2026-12-01",
+  "scanned": "2026-12-08",
   "hold": false
  },
  "BWA": {
@@ -697,22 +700,22 @@
    "checks": 7,
    "timing": "Mid-range",
    "fcf": 11.4,
-   "shy": 6.7,
-   "pe": 9.6,
-   "dd": -36.1,
-   "up": 52.5,
+   "shy": 6.6,
+   "pe": 9.5,
+   "dd": -36.4,
+   "up": 52.6,
    "nd": 0.8,
    "why": [
     "FCF yield 11.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.7%/yr to holders (dividend 1.3% + buyback 5.3%)",
-    "Fwd P/E 9.6 vs sector median 19.0",
-    "36% below 52w high, 21% above 52w low",
+    "Returns 6.6%/yr to holders (dividend 1.3% + buyback 5.3%)",
+    "Fwd P/E 9.5 vs sector median 18.8",
+    "36% below 52w high, 20% above 52w low",
     "Analysts: 3 Hold / 13 Buy / 0 Sell, avg target +53%"
    ],
    "risk": []
   },
-  "scan_rank": 25,
-  "scanned": "2026-12-01",
+  "scan_rank": 29,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "CARG": {
@@ -725,27 +728,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 68.7,
+   "score": 67.2,
    "tier": "B",
    "checks": 6,
    "timing": "Turning up",
-   "fcf": 10.4,
+   "fcf": 10.2,
    "shy": 9.4,
-   "pe": 12.0,
-   "dd": -21.5,
-   "up": 28.3,
+   "pe": 12.4,
+   "dd": -19.3,
+   "up": 24.9,
    "nd": 0.1,
    "why": [
-    "FCF yield 10.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 10.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 9.4%/yr to holders (dividend 0.0% + buyback 9.4%)",
-    "Fwd P/E 12.0 vs sector median 21.7",
-    "21% below 52w high, 23% above 52w low",
-    "Analysts: 4 Hold / 8 Buy / 0 Sell, avg target +28%"
+    "Fwd P/E 12.4 vs sector median 22.1",
+    "Analysts: 4 Hold / 8 Buy / 0 Sell, avg target +25%",
+    "Beat EPS by 5% yet stock moved -7.6% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 10,
-  "scanned": "2026-12-01",
+  "scan_rank": 20,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "CHKP": {
@@ -786,107 +789,105 @@
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "Chord Energy Corporation",
   "sector": "Energy Minerals",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 65.9,
+   "score": 67.5,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 20.1,
-   "shy": 9.3,
-   "pe": 5.4,
-   "dd": -17.6,
-   "up": 37.9,
+   "fcf": 20.9,
+   "shy": 9.6,
+   "pe": 5.2,
+   "dd": -20.9,
+   "up": 40.9,
    "nd": 0.2,
    "why": [
-    "FCF yield 20.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.3%/yr to holders (dividend 3.8% + buyback 5.5%)",
-    "Fwd P/E 5.4 vs sector median 7.5",
-    "Analysts: 5 Hold / 16 Buy / 0 Sell, avg target +38%",
-    "Beat EPS by 7% yet stock moved -7.9% — capitulation signature"
+    "FCF yield 20.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.6%/yr to holders (dividend 4.1% + buyback 5.5%)",
+    "Fwd P/E 5.2 vs sector median 7.6",
+    "21% below 52w high, 45% above 52w low",
+    "Analysts: 6 Hold / 15 Buy / 0 Sell, avg target +41%"
    ],
    "risk": []
   },
-  "scan_rank": null,
-  "scanned": "2026-11-24",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 16,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "CHTR": {
   "ticker": "CHTR",
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 3,
+  "misses": 4,
   "name": "Charter Communications, Inc.",
   "sector": "Consumer Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 53.4,
+   "score": 52.9,
    "tier": "C",
    "checks": 4,
    "timing": "Mid-range",
-   "fcf": 14.9,
+   "fcf": 19.0,
    "shy": 10.8,
-   "pe": 11.9,
-   "dd": -40.9,
-   "up": 8.6,
+   "pe": 12.9,
+   "dd": -37.0,
+   "up": 2.1,
    "nd": 4.8,
    "why": [
-    "FCF yield 14.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 19.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 10.8%/yr to holders (dividend 0.0% + buyback 10.8%)",
-    "Fwd P/E 11.9 vs sector median 18.7",
-    "41% below 52w high, 49% above 52w low",
-    "5-year return -78% — long capitulation"
+    "Fwd P/E 12.9 vs sector median 19.5",
+    "37% below 52w high, 58% above 52w low",
+    "5-year return -76% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 4.8x (author's CMCSA trigger was 2.9x)",
     "Missed EPS last quarter (-329%)"
    ]
   },
-  "scan_rank": 162,
-  "scanned": "2026-12-01",
+  "scan_rank": 170,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "CIG": {
   "ticker": "CIG",
   "added": "2026-11-10",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 0,
   "name": "Companhia Energetica de Minas Gerais SA Sponsored ADR Pfd",
   "sector": "Utilities",
   "exchange": "NYSE",
   "thesis": {
-   "score": 62.6,
+   "score": 61.9,
    "tier": "A",
    "checks": 7,
    "timing": "Near lows",
-   "fcf": 10.0,
-   "shy": 9.8,
-   "pe": 8.0,
-   "dd": -32.6,
-   "up": 39.8,
+   "fcf": 10.2,
+   "shy": 9.9,
+   "pe": 8.4,
+   "dd": -29.7,
+   "up": 34.0,
    "nd": 2.4,
    "why": [
-    "FCF yield 10.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.8%/yr to holders (dividend 9.8% + buyback 0.0%)",
-    "Fwd P/E 8.0 vs sector median 19.6",
-    "33% below 52w high, 5% above 52w low",
-    "Analysts: 7 Hold / 0 Buy / 3 Sell, avg target +40%"
+    "FCF yield 10.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.9%/yr to holders (dividend 9.9% + buyback 0.0%)",
+    "Fwd P/E 8.4 vs sector median 19.5",
+    "30% below 52w high, 11% above 52w low",
+    "Analysts: 7 Hold / 0 Buy / 3 Sell, avg target +34%"
    ],
    "risk": [
     "Dividend barely covered by FCF (1.0x)"
    ]
   },
-  "scan_rank": null,
-  "scanned": "2026-11-17",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 65,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "CMCSA": {
   "ticker": "CMCSA",
@@ -898,30 +899,30 @@
   "sector": "Consumer Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 60.6,
+   "score": 60.5,
    "tier": "B",
    "checks": 5,
    "timing": "Turning up",
-   "fcf": 21.6,
-   "shy": 10.0,
-   "pe": 7.4,
-   "dd": -22.1,
-   "up": 9.3,
+   "fcf": 22.0,
+   "shy": 10.3,
+   "pe": 7.2,
+   "dd": -23.4,
+   "up": 11.6,
    "nd": 2.4,
    "why": [
-    "FCF yield 21.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 10.0%/yr to holders (dividend 5.2% + buyback 4.9%)",
-    "Fwd P/E 7.4 vs sector median 18.7",
-    "22% below 52w high, 25% above 52w low",
-    "5-year return -47% — long capitulation"
+    "FCF yield 22.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 10.3%/yr to holders (dividend 5.4% + buyback 4.9%)",
+    "Fwd P/E 7.2 vs sector median 19.5",
+    "23% below 52w high, 23% above 52w low",
+    "5-year return -49% — long capitulation"
    ],
    "risk": [
     "Revenue shrinking -0.2% y/y — value-trap risk",
     "Short interest rising 31%"
    ]
   },
-  "scan_rank": 69,
-  "scanned": "2026-12-01",
+  "scan_rank": 73,
+  "scanned": "2026-12-08",
   "author": {
    "date": "2026-07-23",
    "entry": 21.92,
@@ -940,24 +941,24 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 48.7,
+   "score": 50.0,
    "tier": "C",
    "checks": 3,
    "timing": "Mid-range",
-   "fcf": 7.2,
+   "fcf": 7.8,
    "shy": 6.5,
-   "pe": 15.7,
-   "dd": -0.1,
-   "up": -3.5,
+   "pe": 14.7,
+   "dd": -13.6,
+   "up": 6.6,
    "nd": 0.7,
    "why": [
-    "FCF yield 7.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 7.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 6.5%/yr to holders (dividend 1.6% + buyback 4.9%)"
    ],
    "risk": []
   },
-  "scan_rank": 257,
-  "scanned": "2026-11-17",
+  "scan_rank": 231,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-03",
   "dropped": "2026-11-03"
@@ -1006,27 +1007,27 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 65.0,
+   "score": 65.4,
    "tier": "A",
    "checks": 8,
    "timing": "Near lows",
-   "fcf": 8.9,
-   "shy": 6.2,
+   "fcf": 9.0,
+   "shy": 6.3,
    "pe": 10.2,
-   "dd": -37.2,
-   "up": 62.1,
+   "dd": -37.8,
+   "up": 62.8,
    "nd": 0.8,
    "why": [
-    "FCF yield 8.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.2%/yr to holders (dividend 3.6% + buyback 2.6%)",
-    "EV/EBITDA 3.3 vs sector median 5.1",
-    "37% below 52w high, 7% above 52w low",
-    "Analysts: 2 Hold / 12 Buy / 0 Sell, avg target +62%"
+    "FCF yield 9.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 6.3%/yr to holders (dividend 3.7% + buyback 2.6%)",
+    "EV/EBITDA 3.3 vs sector median 5.0",
+    "38% below 52w high, 6% above 52w low",
+    "Analysts: 2 Hold / 12 Buy / 0 Sell, avg target +63%"
    ],
    "risk": []
   },
-  "scan_rank": 29,
-  "scanned": "2026-12-01",
+  "scan_rank": 35,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "CRGY": {
@@ -1039,27 +1040,27 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.0,
+   "score": 63.3,
    "tier": "B",
-   "checks": 5,
+   "checks": 6,
    "timing": "Mid-range",
-   "fcf": 17.6,
-   "shy": 4.4,
-   "pe": 4.2,
-   "dd": -29.0,
-   "up": 74.0,
+   "fcf": 18.2,
+   "shy": 4.6,
+   "pe": 4.1,
+   "dd": -31.4,
+   "up": 79.5,
    "nd": 1.7,
    "why": [
-    "FCF yield 17.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 4.4%/yr to holders (dividend 4.4% + buyback 0.0%)",
-    "Fwd P/E 4.2 vs sector median 7.7",
-    "29% below 52w high, 43% above 52w low",
-    "Analysts: 3 Hold / 17 Buy / 0 Sell, avg target +74%"
+    "FCF yield 18.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 4.6%/yr to holders (dividend 4.6% + buyback 0.0%)",
+    "Fwd P/E 4.1 vs sector median 7.6",
+    "31% below 52w high, 38% above 52w low",
+    "Analysts: 3 Hold / 17 Buy / 0 Sell, avg target +79%"
    ],
    "risk": []
   },
-  "scan_rank": 46,
-  "scanned": "2026-12-01",
+  "scan_rank": 47,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "CRM": {
@@ -1072,27 +1073,29 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.2,
-   "tier": "B",
-   "checks": 6,
-   "timing": "Mid-range",
-   "fcf": 9.5,
-   "shy": 4.3,
-   "pe": 11.6,
-   "dd": -28.1,
-   "up": 46.2,
-   "nd": 2.3,
+   "score": 67.1,
+   "tier": "A",
+   "checks": 7,
+   "timing": "Still falling",
+   "fcf": 10.1,
+   "shy": 4.4,
+   "pe": 10.4,
+   "dd": -33.0,
+   "up": 40.1,
+   "nd": 2.5,
    "why": [
-    "FCF yield 9.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 4.3%/yr to holders (dividend 0.9% + buyback 3.4%)",
-    "Fwd P/E 11.6 vs sector median 21.7",
-    "28% below 52w high, 32% above 52w low",
-    "5-year return -35% — long capitulation"
+    "FCF yield 10.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 4.4%/yr to holders (dividend 1.0% + buyback 3.4%)",
+    "Fwd P/E 10.4 vs sector median 22.1",
+    "33% below 52w high, 23% above 52w low",
+    "5-year return -32% — long capitulation"
    ],
-   "risk": []
+   "risk": [
+    "Leverage: net debt/EBITDA 2.5x (author's CMCSA trigger was 2.9x)"
+   ]
   },
-  "scan_rank": 43,
-  "scanned": "2026-12-01",
+  "scan_rank": 21,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "CROX": {
@@ -1100,7 +1103,7 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 5,
+  "misses": 6,
   "name": "Crocs, Inc.",
   "sector": "Consumer Non-Durables",
   "exchange": "NASDAQ",
@@ -1128,7 +1131,7 @@
   "scan_rank": null,
   "scanned": "2026-10-27",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "CRUS": {
   "ticker": "CRUS",
@@ -1140,26 +1143,27 @@
   "sector": "Electronic Technology",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 62.1,
+   "score": 65.4,
    "tier": "B",
-   "checks": 5,
-   "timing": "Turning up",
-   "fcf": 9.0,
+   "checks": 6,
+   "timing": "Near lows",
+   "fcf": 10.0,
    "shy": 3.2,
-   "pe": 14.9,
-   "dd": -35.4,
-   "up": 17.2,
+   "pe": 13.5,
+   "dd": -41.6,
+   "up": 29.6,
    "nd": -1.2,
    "why": [
-    "FCF yield 9.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 14.9 vs sector median 22.9",
-    "35% below 52w high, 11% above 52w low"
+    "FCF yield 10.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 13.5 vs sector median 22.9",
+    "42% below 52w high, 0% above 52w low",
+    "Analysts: 2 Hold / 3 Buy / 1 Sell, avg target +30%"
    ],
    "risk": []
   },
-  "scan_rank": 52,
-  "scanned": "2026-12-01",
-  "hold": true
+  "scan_rank": 34,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "CSTM": {
   "ticker": "CSTM",
@@ -1171,27 +1175,27 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.4,
+   "score": 65.7,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 11.4,
+   "fcf": 11.7,
    "shy": 5.6,
-   "pe": 5.2,
-   "dd": -43.5,
-   "up": 60.3,
+   "pe": 5.0,
+   "dd": -45.0,
+   "up": 64.6,
    "nd": 1.4,
    "why": [
-    "FCF yield 11.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 11.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.6%/yr to holders (dividend 0.0% + buyback 5.6%)",
-    "Fwd P/E 5.2 vs sector median 12.8",
-    "43% below 52w high, 26% above 52w low",
-    "Analysts: 1 Hold / 5 Buy / 0 Sell, avg target +60%"
+    "Fwd P/E 5.0 vs sector median 13.2",
+    "45% below 52w high, 18% above 52w low",
+    "Analysts: 1 Hold / 5 Buy / 0 Sell, avg target +65%"
    ],
    "risk": []
   },
-  "scan_rank": 33,
-  "scanned": "2026-12-01",
+  "scan_rank": 28,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "CTSH": {
@@ -1204,27 +1208,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 63.4,
+   "score": 63.0,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
    "fcf": 8.3,
-   "shy": 5.3,
-   "pe": 11.0,
-   "dd": -27.2,
-   "up": 9.4,
+   "shy": 5.2,
+   "pe": 11.1,
+   "dd": -26.6,
+   "up": 8.6,
    "nd": 0.1,
    "why": [
     "FCF yield 8.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.3%/yr to holders (dividend 2.1% + buyback 3.2%)",
-    "Fwd P/E 11.0 vs sector median 21.7",
-    "27% below 52w high, 71% above 52w low",
+    "Returns 5.2%/yr to holders (dividend 2.0% + buyback 3.2%)",
+    "Fwd P/E 11.1 vs sector median 22.1",
+    "27% below 52w high, 72% above 52w low",
     "Short interest -39% over ~6 weeks — shorts leaving"
    ],
    "risk": []
   },
-  "scan_rank": 41,
-  "scanned": "2026-12-01",
+  "scan_rank": 51,
+  "scanned": "2026-12-08",
   "hold": true,
   "dropped": "2026-10-27",
   "readded": "2026-11-10"
@@ -1276,27 +1280,27 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 61.1,
+   "score": 62.6,
    "tier": "A",
    "checks": 7,
    "timing": "Still falling",
-   "fcf": 23.7,
-   "shy": 0.6,
-   "pe": 7.2,
-   "dd": -51.0,
-   "up": 41.3,
+   "fcf": 24.5,
+   "shy": 1.0,
+   "pe": 6.4,
+   "dd": -52.7,
+   "up": 46.3,
    "nd": 0.4,
    "why": [
-    "FCF yield 23.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "EV/EBITDA 2.9 vs sector median 5.1",
-    "51% below 52w high, 59% above 52w low",
-    "Analysts: 4 Hold / 0 Buy / 2 Sell, avg target +41%",
+    "FCF yield 24.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "EV/EBITDA 2.8 vs sector median 5.0",
+    "53% below 52w high, 53% above 52w low",
+    "Analysts: 4 Hold / 0 Buy / 2 Sell, avg target +46%",
     "Beat EPS by 37% yet stock moved -23.1% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 62,
-  "scanned": "2026-12-01",
+  "scan_rank": 57,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "DECK": {
@@ -1309,28 +1313,28 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 69.8,
+   "score": 72.2,
    "tier": "A",
-   "checks": 8,
-   "timing": "Turning up",
-   "fcf": 9.5,
+   "checks": 9,
+   "timing": "Near lows",
+   "fcf": 10.4,
    "shy": 6.8,
-   "pe": 10.7,
-   "dd": -31.8,
-   "up": 14.4,
+   "pe": 9.7,
+   "dd": -37.9,
+   "up": 25.6,
    "nd": -0.5,
    "why": [
-    "FCF yield 9.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 10.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 6.8%/yr to holders (dividend 0.0% + buyback 6.8%)",
-    "Fwd P/E 10.7 vs sector median 16.9",
-    "32% below 52w high, 8% above 52w low",
-    "Beat EPS by 29% yet stock moved -5.1% — capitulation signature"
+    "Fwd P/E 9.7 vs sector median 16.4",
+    "38% below 52w high, 0% above 52w low",
+    "Analysts: 12 Hold / 12 Buy / 4 Sell, avg target +26%"
    ],
    "risk": []
   },
-  "scan_rank": 7,
-  "scanned": "2026-12-01",
-  "hold": true
+  "scan_rank": 5,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "DINO": {
   "ticker": "DINO",
@@ -1342,27 +1346,27 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 72.8,
+   "score": 72.1,
    "tier": "A",
    "checks": 8,
-   "timing": "Still falling",
-   "fcf": 21.4,
+   "timing": "Mid-range",
+   "fcf": 21.3,
    "shy": 5.8,
-   "pe": 3.8,
-   "dd": -31.0,
-   "up": 34.7,
+   "pe": 3.9,
+   "dd": -30.7,
+   "up": 30.3,
    "nd": -0.0,
    "why": [
-    "FCF yield 21.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.8%/yr to holders (dividend 2.3% + buyback 3.5%)",
-    "Fwd P/E 3.8 vs sector median 7.7",
-    "31% below 52w high, 95% above 52w low",
-    "Analysts: 10 Hold / 8 Buy / 2 Sell, avg target +35%"
+    "FCF yield 21.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.8%/yr to holders (dividend 2.2% + buyback 3.5%)",
+    "Fwd P/E 3.9 vs sector median 7.6",
+    "31% below 52w high, 96% above 52w low",
+    "Analysts: 10 Hold / 8 Buy / 2 Sell, avg target +30%"
    ],
    "risk": []
   },
   "scan_rank": 6,
-  "scanned": "2026-12-01",
+  "scanned": "2026-12-08",
   "hold": false
  },
  "DK": {
@@ -1375,29 +1379,29 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.6,
+   "score": 63.4,
    "tier": "A",
    "checks": 7,
-   "timing": "Still falling",
-   "fcf": 37.0,
+   "timing": "Mid-range",
+   "fcf": 35.6,
    "shy": 6.3,
-   "pe": 2.5,
-   "dd": -34.2,
-   "up": 49.0,
+   "pe": 2.4,
+   "dd": -31.6,
+   "up": 40.2,
    "nd": 0.9,
    "why": [
-    "FCF yield 37.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 35.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 6.3%/yr to holders (dividend 1.9% + buyback 4.4%)",
-    "Fwd P/E 2.5 vs sector median 7.7",
-    "34% below 52w high, 109% above 52w low",
-    "Analysts: 6 Hold / 6 Buy / 0 Sell, avg target +49%"
+    "Fwd P/E 2.4 vs sector median 7.6",
+    "32% below 52w high, 118% above 52w low",
+    "Analysts: 6 Hold / 6 Buy / 0 Sell, avg target +40%"
    ],
    "risk": [
     "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
    ]
   },
-  "scan_rank": 32,
-  "scanned": "2026-12-01",
+  "scan_rank": 45,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "DLO": {
@@ -1410,27 +1414,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 60.1,
+   "score": 62.7,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 12.3,
-   "shy": 1.5,
-   "pe": 15.7,
-   "dd": -20.7,
-   "up": 43.1,
+   "fcf": 12.9,
+   "shy": 1.6,
+   "pe": 15.0,
+   "dd": -24.5,
+   "up": 50.4,
    "nd": -3.1,
    "why": [
-    "FCF yield 12.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 15.7 vs sector median 21.7",
-    "21% below 52w high, 20% above 52w low",
-    "5-year return -63% — long capitulation",
-    "Analysts: 1 Hold / 8 Buy / 0 Sell, avg target +43%"
+    "FCF yield 12.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 15.0 vs sector median 22.1",
+    "25% below 52w high, 15% above 52w low",
+    "5-year return -64% — long capitulation",
+    "Analysts: 1 Hold / 8 Buy / 0 Sell, avg target +50%"
    ],
    "risk": []
   },
-  "scan_rank": 73,
-  "scanned": "2026-12-01",
+  "scan_rank": 54,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "DOO": {
@@ -1443,25 +1447,25 @@
   "sector": "Producer Manufacturing",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 50.5,
+   "score": 51.8,
    "tier": "C",
    "checks": 4,
-   "timing": "Turning up",
-   "fcf": 17.3,
-   "shy": 1.1,
-   "pe": 21.2,
-   "dd": -24.6,
-   "up": 14.5,
+   "timing": "Mid-range",
+   "fcf": 17.6,
+   "shy": 1.2,
+   "pe": 19.9,
+   "dd": -27.5,
+   "up": 18.4,
    "nd": 2.1,
    "why": [
-    "FCF yield 17.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "EV/EBITDA 7.6 vs sector median 13.6",
-    "25% below 52w high, 26% above 52w low"
+    "FCF yield 17.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "EV/EBITDA 7.7 vs sector median 13.4",
+    "28% below 52w high, 22% above 52w low"
    ],
    "risk": []
   },
-  "scan_rank": 224,
-  "scanned": "2026-12-01",
+  "scan_rank": 188,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-03",
   "dropped": "2026-11-03"
@@ -1476,27 +1480,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 77.1,
+   "score": 76.3,
    "tier": "A",
-   "checks": 9,
+   "checks": 8,
    "timing": "Near lows",
-   "fcf": 12.1,
-   "shy": 5.2,
-   "pe": 7.9,
-   "dd": -48.9,
-   "up": 25.7,
+   "fcf": 11.8,
+   "shy": 5.0,
+   "pe": 8.1,
+   "dd": -48.1,
+   "up": 23.5,
    "nd": 0.8,
    "why": [
-    "FCF yield 12.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.2%/yr to holders (dividend 5.2% + buyback 0.0%)",
-    "Fwd P/E 7.9 vs sector median 21.7",
-    "49% below 52w high, 9% above 52w low",
-    "5-year return -39% — long capitulation"
+    "FCF yield 11.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.0%/yr to holders (dividend 5.0% + buyback 0.0%)",
+    "Fwd P/E 8.1 vs sector median 22.1",
+    "48% below 52w high, 10% above 52w low",
+    "5-year return -38% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 1,
-  "scanned": "2026-12-01",
+  "scan_rank": 2,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "DXC": {
@@ -1513,16 +1517,16 @@
    "tier": "A",
    "checks": 7,
    "timing": "Mid-range",
-   "fcf": 44.2,
+   "fcf": 43.3,
    "shy": 8.7,
-   "pe": 6.4,
-   "dd": -8.5,
-   "up": -16.6,
+   "pe": 6.5,
+   "dd": -6.7,
+   "up": -18.2,
    "nd": 1.7,
    "why": [
-    "FCF yield 44.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 43.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 8.7%/yr to holders (dividend 0.0% + buyback 8.7%)",
-    "Fwd P/E 6.4 vs sector median 21.7",
+    "Fwd P/E 6.5 vs sector median 22.1",
     "5-year return -51% — long capitulation",
     "Beat EPS by 19% yet stock moved -6.9% — capitulation signature"
    ],
@@ -1531,8 +1535,8 @@
     "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
    ]
   },
-  "scan_rank": 24,
-  "scanned": "2026-12-01",
+  "scan_rank": 30,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "EEFT": {
@@ -1540,35 +1544,35 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 3,
   "name": "Euronet Worldwide, Inc.",
   "sector": "Commercial Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 59.5,
+   "score": 59.4,
    "tier": "C",
    "checks": 4,
    "timing": "Turning up",
-   "fcf": 11.1,
+   "fcf": 11.0,
    "shy": 10.1,
    "pe": 6.6,
-   "dd": -17.3,
-   "up": 2.8,
+   "dd": -16.7,
+   "up": 2.1,
    "nd": 0.7,
    "why": [
-    "FCF yield 11.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 11.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 10.1%/yr to holders (dividend 0.0% + buyback 10.1%)",
-    "Fwd P/E 6.6 vs sector median 16.2",
-    "5-year return -34% — long capitulation"
+    "Fwd P/E 6.6 vs sector median 16.3",
+    "5-year return -39% — long capitulation"
    ],
    "risk": [
     "Missed EPS last quarter (-3%)"
    ]
   },
-  "scan_rank": 86,
-  "scanned": "2026-12-01",
+  "scan_rank": 88,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "ENS": {
   "ticker": "ENS",
@@ -1580,27 +1584,27 @@
   "sector": "Producer Manufacturing",
   "exchange": "NYSE",
   "thesis": {
-   "score": 67.1,
+   "score": 66.9,
    "tier": "B",
    "checks": 6,
    "timing": "Near lows",
    "fcf": 13.8,
-   "shy": 7.8,
+   "shy": 7.7,
    "pe": 9.9,
-   "dd": -45.7,
-   "up": 81.7,
+   "dd": -45.8,
+   "up": 82.2,
    "nd": 0.8,
    "why": [
     "FCF yield 13.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.8%/yr to holders (dividend 0.8% + buyback 7.0%)",
-    "Fwd P/E 9.9 vs sector median 19.0",
+    "Returns 7.7%/yr to holders (dividend 0.8% + buyback 7.0%)",
+    "Fwd P/E 9.9 vs sector median 18.8",
     "46% below 52w high, 8% above 52w low",
-    "Analysts: 1 Hold / 6 Buy / 0 Sell, avg target +82%"
+    "Analysts: 1 Hold / 5 Buy / 0 Sell, avg target +82%"
    ],
    "risk": []
   },
-  "scan_rank": 19,
-  "scanned": "2026-12-01",
+  "scan_rank": 22,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "EPAM": {
@@ -1613,26 +1617,26 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 54.4,
+   "score": 54.0,
    "tier": "C",
    "checks": 4,
    "timing": "Mid-range",
    "fcf": 5.6,
    "shy": 4.6,
-   "pe": 12.3,
-   "dd": -26.3,
+   "pe": 12.4,
+   "dd": -25.8,
    "up": 7.5,
    "nd": -1.1,
    "why": [
     "Returns 4.6%/yr to holders (dividend 0.0% + buyback 4.6%)",
-    "Fwd P/E 12.3 vs sector median 21.7",
-    "26% below 52w high, 125% above 52w low",
-    "5-year return -74% — long capitulation"
+    "Fwd P/E 12.4 vs sector median 22.1",
+    "26% below 52w high, 126% above 52w low",
+    "5-year return -72% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 145,
-  "scanned": "2026-12-01",
+  "scan_rank": 155,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -1647,26 +1651,25 @@
   "sector": "Electronic Technology",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 59.5,
-   "tier": "B",
-   "checks": 5,
+   "score": 54.9,
+   "tier": "C",
+   "checks": 4,
    "timing": "Turning up",
-   "fcf": 8.9,
+   "fcf": 9.0,
    "shy": 2.0,
-   "pe": 17.2,
-   "dd": -25.0,
-   "up": 2.0,
+   "pe": 17.4,
+   "dd": -24.3,
+   "up": 1.0,
    "nd": -0.3,
    "why": [
-    "FCF yield 8.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 17.2 vs sector median 22.9",
-    "25% below 52w high, 14% above 52w low",
-    "Short interest -19% over ~6 weeks — shorts leaving"
+    "FCF yield 9.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 17.4 vs sector median 22.9",
+    "24% below 52w high, 15% above 52w low"
    ],
    "risk": []
   },
-  "scan_rank": 85,
-  "scanned": "2026-12-01",
+  "scan_rank": 142,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -1676,73 +1679,73 @@
   "added": "2026-12-01",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "Ero Copper Corp.",
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.4,
-   "tier": "A",
-   "checks": 7,
-   "timing": "Still falling",
-   "fcf": 10.6,
+   "score": 55.4,
+   "tier": "B",
+   "checks": 6,
+   "timing": "Near lows",
+   "fcf": 10.3,
    "shy": 0.0,
-   "pe": 5.4,
-   "dd": -47.4,
-   "up": 78.1,
+   "pe": 5.5,
+   "dd": -45.9,
+   "up": 71.9,
    "nd": 0.6,
    "why": [
-    "FCF yield 10.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 5.4 vs sector median 12.8",
-    "47% below 52w high, 6% above 52w low",
-    "Analysts: 9 Hold / 9 Buy / 0 Sell, avg target +78%",
-    "Short interest -20% over ~6 weeks — shorts leaving"
+    "FCF yield 10.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 5.5 vs sector median 13.2",
+    "46% below 52w high, 9% above 52w low",
+    "Analysts: 9 Hold / 9 Buy / 0 Sell, avg target +72%"
    ],
    "risk": [
-    "High beta 2.40"
+    "High beta 2.27"
    ]
   },
-  "scan_rank": 87,
-  "scanned": "2026-12-01",
-  "hold": false
+  "scan_rank": 134,
+  "scanned": "2026-12-08",
+  "hold": false,
+  "missed_on": "2026-12-08"
  },
  "EXPE": {
   "ticker": "EXPE",
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Expedia Group, Inc.",
   "sector": "Consumer Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 59.1,
+   "score": 58.2,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 12.7,
-   "shy": 5.8,
-   "pe": 11.7,
-   "dd": -27.3,
-   "up": 34.2,
+   "fcf": 12.4,
+   "shy": 5.9,
+   "pe": 12.0,
+   "dd": -25.6,
+   "up": 31.2,
    "nd": -0.4,
    "why": [
-    "FCF yield 12.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.8%/yr to holders (dividend 0.7% + buyback 5.1%)",
-    "Fwd P/E 11.7 vs sector median 18.7",
-    "27% below 52w high, 34% above 52w low",
-    "Analysts: 22 Hold / 14 Buy / 1 Sell, avg target +34%"
+    "FCF yield 12.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.9%/yr to holders (dividend 0.7% + buyback 5.1%)",
+    "Fwd P/E 12.0 vs sector median 19.5",
+    "26% below 52w high, 37% above 52w low",
+    "Analysts: 22 Hold / 14 Buy / 1 Sell, avg target +31%"
    ],
    "risk": [
     "Short interest rising 26%"
    ]
   },
-  "scan_rank": 91,
-  "scanned": "2026-12-01",
+  "scan_rank": 102,
+  "scanned": "2026-12-08",
   "hold": false,
   "dropped": "2026-10-27",
   "readded": "2026-11-17",
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "F": {
   "ticker": "F",
@@ -1756,34 +1759,34 @@
    "entry": 12.15,
    "note": "Chairman bought, quants long; base $17–18"
   },
-  "hold": false,
+  "hold": true,
   "name": "Ford Motor Company",
   "sector": "Consumer Durables",
   "thesis": {
-   "score": 54.1,
+   "score": 54.4,
    "tier": "C",
    "checks": 3,
    "timing": "Turning up",
-   "fcf": 10.5,
-   "shy": 4.9,
-   "pe": 6.5,
-   "dd": -30.8,
-   "up": 21.6,
+   "fcf": 10.6,
+   "shy": 5.0,
+   "pe": 6.4,
+   "dd": -31.9,
+   "up": 24.1,
    "nd": 13.8,
    "why": [
-    "FCF yield 10.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 4.9%/yr to holders (dividend 4.9% + buyback 0.0%)",
-    "Fwd P/E 6.5 vs sector median 18.1",
-    "31% below 52w high, 11% above 52w low",
-    "5-year return -37% — long capitulation"
+    "FCF yield 10.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.0%/yr to holders (dividend 5.0% + buyback 0.0%)",
+    "Fwd P/E 6.4 vs sector median 17.4",
+    "32% below 52w high, 10% above 52w low",
+    "5-year return -38% — long capitulation"
    ],
    "risk": [
     "Net debt/EBITDA 13.8x includes the captive finance arm — check industrial net cash",
     "Revenue shrinking -1.4% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 151,
-  "scanned": "2026-12-01",
+  "scan_rank": 146,
+  "scanned": "2026-12-08",
   "pinned": true
  },
  "FBIN": {
@@ -1791,37 +1794,37 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 6,
+  "misses": 7,
   "name": "Fortune Brands Innovations, Inc.",
   "sector": "Producer Manufacturing",
   "exchange": "NYSE",
   "thesis": {
-   "score": 50.2,
+   "score": 50.9,
    "tier": "C",
    "checks": 2,
    "timing": "Mid-range",
-   "fcf": 9.5,
+   "fcf": 9.8,
    "shy": 5.1,
-   "pe": 15.1,
-   "dd": -24.0,
-   "up": -0.3,
+   "pe": 14.7,
+   "dd": -26.0,
+   "up": 2.4,
    "nd": 3.0,
    "why": [
-    "FCF yield 9.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 9.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.1%/yr to holders (dividend 2.1% + buyback 3.0%)",
-    "Fwd P/E 15.1 vs sector median 19.0",
-    "24% below 52w high, 52% above 52w low",
-    "5-year return -44% — long capitulation"
+    "Fwd P/E 14.7 vs sector median 18.8",
+    "26% below 52w high, 48% above 52w low",
+    "5-year return -46% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.0x (author's CMCSA trigger was 2.9x)",
     "Revenue shrinking -3.0% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 227,
-  "scanned": "2026-12-01",
+  "scan_rank": 207,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "FIS": {
   "ticker": "FIS",
@@ -1833,29 +1836,29 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 74.4,
+   "score": 76.5,
    "tier": "A",
-   "checks": 7,
-   "timing": "Near lows",
-   "fcf": 20.0,
-   "shy": 9.4,
-   "pe": 4.7,
-   "dd": -59.6,
-   "up": 21.6,
+   "checks": 8,
+   "timing": "Still falling",
+   "fcf": 21.5,
+   "shy": 9.7,
+   "pe": 4.4,
+   "dd": -62.3,
+   "up": 30.2,
    "nd": 3.6,
    "why": [
-    "FCF yield 20.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.4%/yr to holders (dividend 6.2% + buyback 3.2%)",
-    "Fwd P/E 4.7 vs sector median 21.7",
-    "60% below 52w high, 8% above 52w low",
-    "5-year return -74% — long capitulation"
+    "FCF yield 21.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.7%/yr to holders (dividend 6.5% + buyback 3.2%)",
+    "Fwd P/E 4.4 vs sector median 22.1",
+    "62% below 52w high, 1% above 52w low",
+    "5-year return -76% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.6x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 3,
-  "scanned": "2026-12-01",
+  "scan_rank": 1,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "FISV": {
@@ -1868,29 +1871,30 @@
   "sector": "Commercial Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 47.9,
+   "score": 50.8,
    "tier": "C",
-   "checks": 2,
+   "checks": 3,
    "timing": "Turning up",
-   "fcf": 10.3,
+   "fcf": 11.0,
    "shy": 5.3,
-   "pe": 8.0,
-   "dd": -16.8,
-   "up": 9.1,
+   "pe": 7.5,
+   "dd": -22.3,
+   "up": 16.3,
    "nd": 3.6,
    "why": [
-    "FCF yield 10.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 11.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.3%/yr to holders (dividend 0.0% + buyback 5.3%)",
-    "Fwd P/E 8.0 vs sector median 16.2",
-    "5-year return -40% — long capitulation"
+    "Fwd P/E 7.5 vs sector median 16.3",
+    "22% below 52w high, 25% above 52w low",
+    "5-year return -47% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.6x (author's CMCSA trigger was 2.9x)",
     "Revenue shrinking -1.7% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 284,
-  "scanned": "2026-12-01",
+  "scan_rank": 211,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-10-27",
   "dropped": "2026-10-27"
@@ -1905,30 +1909,30 @@
   "sector": "Health Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 61.7,
+   "score": 60.4,
    "tier": "C",
    "checks": 3,
    "timing": "Near lows",
    "fcf": 19.2,
-   "shy": 7.8,
-   "pe": 9.0,
-   "dd": -24.1,
-   "up": -4.7,
+   "shy": 7.7,
+   "pe": 9.3,
+   "dd": -21.3,
+   "up": -8.1,
    "nd": 2.6,
    "why": [
     "FCF yield 19.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.8%/yr to holders (dividend 3.0% + buyback 4.8%)",
-    "Fwd P/E 9.0 vs sector median 18.0",
-    "24% below 52w high, 0% above 52w low",
-    "5-year return -33% — long capitulation"
+    "Returns 7.7%/yr to holders (dividend 2.9% + buyback 4.8%)",
+    "Fwd P/E 9.3 vs sector median 18.7",
+    "21% below 52w high, 6% above 52w low",
+    "5-year return -34% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 2.6x (author's CMCSA trigger was 2.9x)",
     "Missed EPS last quarter (-5%)"
    ]
   },
-  "scan_rank": 57,
-  "scanned": "2026-12-01",
+  "scan_rank": 76,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -1938,35 +1942,35 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 4,
+  "misses": 5,
   "name": "Shift4 Payments, Inc.",
   "sector": "Commercial Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 51.8,
+   "score": 54.4,
    "tier": "B",
    "checks": 5,
    "timing": "Turning up",
-   "fcf": 14.7,
+   "fcf": 15.6,
    "shy": 6.0,
-   "pe": 8.7,
-   "dd": -39.5,
-   "up": 9.2,
+   "pe": 8.2,
+   "dd": -40.4,
+   "up": 15.7,
    "nd": 3.5,
    "why": [
-    "FCF yield 14.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 15.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 6.0%/yr to holders (dividend 0.0% + buyback 6.0%)",
-    "Fwd P/E 8.7 vs sector median 16.2",
-    "39% below 52w high, 29% above 52w low"
+    "Fwd P/E 8.2 vs sector median 16.3",
+    "40% below 52w high, 22% above 52w low"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.5x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 187,
-  "scanned": "2026-12-01",
+  "scan_rank": 145,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "FSLR": {
   "ticker": "FSLR",
@@ -2007,35 +2011,35 @@
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Fortuna Mining Corp.",
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.8,
+   "score": 57.2,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 15.9,
+   "fcf": 15.1,
    "shy": 0.4,
-   "pe": 7.6,
-   "dd": -39.8,
-   "up": 63.9,
+   "pe": 8.0,
+   "dd": -36.5,
+   "up": 54.9,
    "nd": -0.3,
    "why": [
-    "FCF yield 15.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 7.6 vs sector median 12.8",
-    "40% below 52w high, 15% above 52w low",
-    "Analysts: 1 Hold / 3 Buy / 0 Sell, avg target +64%"
+    "FCF yield 15.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 8.0 vs sector median 13.2",
+    "37% below 52w high, 21% above 52w low",
+    "Analysts: 1 Hold / 3 Buy / 0 Sell, avg target +55%"
    ],
    "risk": [
-    "High beta 2.28"
+    "High beta 2.06"
    ]
   },
-  "scan_rank": 99,
-  "scanned": "2026-12-01",
+  "scan_rank": 112,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "G": {
   "ticker": "G",
@@ -2076,32 +2080,32 @@
   "added": "2026-10-27",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 0,
   "name": "Gap, Inc.",
   "sector": "Retail Trade",
   "exchange": "NYSE",
   "thesis": {
-   "score": 55.2,
-   "tier": "C",
-   "checks": 4,
-   "timing": "Turning up",
-   "fcf": 16.6,
-   "shy": 3.5,
-   "pe": 10.0,
-   "dd": -20.9,
-   "up": 3.8,
+   "score": 64.3,
+   "tier": "B",
+   "checks": 6,
+   "timing": "Near lows",
+   "fcf": 19.1,
+   "shy": 3.7,
+   "pe": 8.7,
+   "dd": -31.2,
+   "up": 19.3,
    "nd": 1.2,
    "why": [
-    "FCF yield 16.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 10.0 vs sector median 17.4",
-    "21% below 52w high, 28% above 52w low"
+    "FCF yield 19.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 8.7 vs sector median 17.2",
+    "31% below 52w high, 11% above 52w low",
+    "Short interest -20% over ~6 weeks — shorts leaving"
    ],
    "risk": []
   },
-  "scan_rank": 133,
-  "scanned": "2026-12-01",
-  "hold": true,
-  "missed_on": "2026-12-01"
+  "scan_rank": 43,
+  "scanned": "2026-12-08",
+  "hold": true
  },
  "GEN": {
   "ticker": "GEN",
@@ -2150,31 +2154,31 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.3,
+   "score": 56.7,
    "tier": "C",
    "checks": 4,
-   "timing": "Mid-range",
-   "fcf": 14.2,
-   "shy": 4.8,
-   "pe": 7.7,
-   "dd": -42.2,
-   "up": 33.6,
+   "timing": "Turning up",
+   "fcf": 14.3,
+   "shy": 4.6,
+   "pe": 8.3,
+   "dd": -39.1,
+   "up": 22.0,
    "nd": 0.1,
    "why": [
-    "FCF yield 14.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 4.8%/yr to holders (dividend 4.7% + buyback 0.1%)",
-    "Fwd P/E 7.7 vs sector median 12.8",
-    "42% below 52w high, 14% above 52w low",
-    "Analysts: 6 Hold / 8 Buy / 1 Sell, avg target +34%"
+    "FCF yield 14.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 4.6%/yr to holders (dividend 4.5% + buyback 0.1%)",
+    "Fwd P/E 8.3 vs sector median 13.2",
+    "39% below 52w high, 21% above 52w low",
+    "Analysts: 5 Hold / 7 Buy / 1 Sell, avg target +22%"
    ],
    "risk": [
-    "High beta 1.61",
+    "High beta 1.53",
     "Missed EPS last quarter (-11%)",
     "Short interest rising 59%"
    ]
   },
-  "scan_rank": 104,
-  "scanned": "2026-12-01",
+  "scan_rank": 117,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -2218,34 +2222,34 @@
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Globus Medical Inc",
   "sector": "Health Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 61.9,
+   "score": 60.3,
    "tier": "C",
    "checks": 4,
-   "timing": "Near lows",
-   "fcf": 7.9,
+   "timing": "Mid-range",
+   "fcf": 7.7,
    "shy": 2.1,
-   "pe": 14.7,
-   "dd": -27.7,
-   "up": 27.1,
+   "pe": 15.1,
+   "dd": -26.0,
+   "up": 24.4,
    "nd": -0.4,
    "why": [
-    "FCF yield 7.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 14.7 vs sector median 22.0",
-    "28% below 52w high, 10% above 52w low",
-    "Analysts: 5 Hold / 10 Buy / 0 Sell, avg target +27%",
+    "FCF yield 7.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 15.1 vs sector median 22.2",
+    "26% below 52w high, 13% above 52w low",
+    "Analysts: 4 Hold / 11 Buy / 0 Sell, avg target +24%",
     "Beat EPS by 3% yet stock moved -18.4% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 55,
-  "scanned": "2026-12-01",
+  "scan_rank": 79,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "GNTX": {
   "ticker": "GNTX",
@@ -2257,29 +2261,29 @@
   "sector": "Producer Manufacturing",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 66.7,
+   "score": 65.7,
    "tier": "B",
    "checks": 5,
    "timing": "Near lows",
-   "fcf": 11.2,
-   "shy": 7.6,
-   "pe": 9.8,
-   "dd": -26.0,
-   "up": 18.4,
+   "fcf": 11.0,
+   "shy": 7.5,
+   "pe": 10.0,
+   "dd": -24.8,
+   "up": 16.5,
    "nd": -0.2,
    "why": [
-    "FCF yield 11.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.6%/yr to holders (dividend 2.5% + buyback 5.2%)",
-    "Fwd P/E 9.8 vs sector median 19.0",
-    "26% below 52w high, 5% above 52w low",
-    "5-year return -44% — long capitulation"
+    "FCF yield 11.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.5%/yr to holders (dividend 2.3% + buyback 5.2%)",
+    "Fwd P/E 10.0 vs sector median 18.8",
+    "25% below 52w high, 7% above 52w low",
+    "5-year return -43% — long capitulation"
    ],
    "risk": [
     "Missed EPS last quarter (-6%)"
    ]
   },
-  "scan_rank": 21,
-  "scanned": "2026-12-01",
+  "scan_rank": 27,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "GSK": {
@@ -2292,25 +2296,25 @@
   "sector": "Health Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 57.9,
+   "score": 56.9,
    "tier": "C",
    "checks": 4,
    "timing": "Turning up",
-   "fcf": 9.2,
+   "fcf": 9.0,
    "shy": 5.2,
-   "pe": 10.7,
-   "dd": -17.3,
-   "up": 10.9,
+   "pe": 11.0,
+   "dd": -15.4,
+   "up": 8.4,
    "nd": 2.0,
    "why": [
-    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 9.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.2%/yr to holders (dividend 3.5% + buyback 1.7%)",
-    "Fwd P/E 10.7 vs sector median 22.0"
+    "Fwd P/E 11.0 vs sector median 22.2"
    ],
    "risk": []
   },
-  "scan_rank": 110,
-  "scanned": "2026-12-01",
+  "scan_rank": 115,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-03",
   "dropped": "2026-11-03"
@@ -2325,29 +2329,29 @@
   "sector": "Producer Manufacturing",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 58.8,
+   "score": 57.4,
    "tier": "A",
    "checks": 7,
    "timing": "Mid-range",
-   "fcf": 10.2,
-   "shy": 9.2,
-   "pe": 10.6,
-   "dd": -42.3,
-   "up": 61.8,
+   "fcf": 9.6,
+   "shy": 9.1,
+   "pe": 11.3,
+   "dd": -38.7,
+   "up": 51.6,
    "nd": 1.8,
    "why": [
-    "FCF yield 10.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.2%/yr to holders (dividend 1.5% + buyback 7.7%)",
-    "Fwd P/E 10.6 vs sector median 19.0",
-    "42% below 52w high, 28% above 52w low",
-    "Analysts: 0 Hold / 5 Buy / 0 Sell, avg target +62%"
+    "FCF yield 9.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.1%/yr to holders (dividend 1.5% + buyback 7.7%)",
+    "Fwd P/E 11.3 vs sector median 18.8",
+    "39% below 52w high, 36% above 52w low",
+    "Analysts: 0 Hold / 5 Buy / 0 Sell, avg target +52%"
    ],
    "risk": [
     "Short interest rising 33%"
    ]
   },
-  "scan_rank": 95,
-  "scanned": "2026-12-01",
+  "scan_rank": 108,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "HRB": {
@@ -2355,7 +2359,7 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "H&R Block, Inc.",
   "sector": "Consumer Services",
   "exchange": "NYSE",
@@ -2379,11 +2383,12 @@
    ],
    "risk": []
   },
-  "scan_rank": 61,
+  "scan_rank": null,
   "scanned": "2026-12-01",
   "hold": true,
   "dropped": "2026-11-10",
-  "readded": "2026-12-01"
+  "readded": "2026-12-01",
+  "missed_on": "2026-12-08"
  },
  "HRL": {
   "ticker": "HRL",
@@ -2395,68 +2400,105 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 52.0,
+   "score": 55.9,
    "tier": "C",
-   "checks": 4,
-   "timing": "Turning up",
-   "fcf": 6.4,
-   "shy": 5.3,
-   "pe": 15.0,
-   "dd": -16.3,
-   "up": 11.7,
-   "nd": 1.7,
+   "checks": 3,
+   "timing": "Still falling",
+   "fcf": 7.4,
+   "shy": 5.8,
+   "pe": 13.7,
+   "dd": -25.4,
+   "up": 15.9,
+   "nd": 1.6,
    "why": [
-    "FCF yield 6.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.3%/yr to holders (dividend 5.3% + buyback 0.0%)",
-    "5-year return -47% — long capitulation",
+    "FCF yield 7.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.8%/yr to holders (dividend 5.8% + buyback 0.0%)",
+    "25% below 52w high, 6% above 52w low",
+    "5-year return -54% — long capitulation",
     "Insiders bought $201.0K on the open market (last 90d, 1 buyer(s))"
    ],
-   "risk": []
+   "risk": [
+    "Revenue shrinking -0.4% y/y — value-trap risk",
+    "Missed EPS last quarter (-9%)"
+   ]
   },
-  "scan_rank": 180,
-  "scanned": "2026-12-01",
+  "scan_rank": 126,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-03",
   "dropped": "2026-11-03"
+ },
+ "HUBS": {
+  "ticker": "HUBS",
+  "added": "2026-12-08",
+  "source": "scan",
+  "status": "active",
+  "misses": 0,
+  "name": "HubSpot, Inc.",
+  "sector": "Technology Services",
+  "exchange": "NYSE",
+  "thesis": {
+   "score": 61.2,
+   "tier": "B",
+   "checks": 6,
+   "timing": "Near lows",
+   "fcf": 9.2,
+   "shy": 0.0,
+   "pe": 13.7,
+   "dd": -54.2,
+   "up": 20.2,
+   "nd": -2.7,
+   "why": [
+    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 13.7 vs sector median 22.1",
+    "54% below 52w high, 10% above 52w low",
+    "5-year return -75% — long capitulation",
+    "Analysts: 26 Hold / 7 Buy / 1 Sell, avg target +20%"
+   ],
+   "risk": []
+  },
+  "scan_rank": 69,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "INFY": {
   "ticker": "INFY",
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Infosys Limited Sponsored ADR",
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 60.4,
+   "score": 60.2,
    "tier": "C",
    "checks": 4,
    "timing": "Turning up",
-   "fcf": 7.1,
-   "shy": 5.8,
-   "pe": 16.1,
-   "dd": -56.8,
-   "up": -3.2,
+   "fcf": 7.3,
+   "shy": 5.9,
+   "pe": 16.4,
+   "dd": -56.1,
+   "up": -4.6,
    "nd": -0.6,
    "why": [
-    "FCF yield 7.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.8%/yr to holders (dividend 3.4% + buyback 2.3%)",
-    "Fwd P/E 16.1 vs sector median 21.7",
-    "57% below 52w high, 28% above 52w low",
-    "5-year return -43% — long capitulation"
+    "FCF yield 7.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.9%/yr to holders (dividend 3.6% + buyback 2.3%)",
+    "Fwd P/E 16.4 vs sector median 22.1",
+    "56% below 52w high, 30% above 52w low",
+    "5-year return -42% — long capitulation"
    ],
    "risk": [
     "Revenue shrinking -1.3% y/y — value-trap risk",
     "Missed EPS last quarter (-0%)"
    ]
   },
-  "scan_rank": 70,
-  "scanned": "2026-12-01",
+  "scan_rank": 81,
+  "scanned": "2026-12-08",
   "hold": false,
   "dropped": "2026-11-03",
   "readded": "2026-11-24",
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "INTC": {
   "ticker": "INTC",
@@ -2483,27 +2525,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 73.6,
-   "tier": "A",
-   "checks": 7,
+   "score": 72.9,
+   "tier": "B",
+   "checks": 6,
    "timing": "Still falling",
-   "fcf": 12.6,
-   "shy": 5.7,
-   "pe": 11.8,
-   "dd": -60.3,
-   "up": 26.6,
+   "fcf": 12.5,
+   "shy": 5.6,
+   "pe": 11.9,
+   "dd": -59.8,
+   "up": 24.4,
    "nd": 0.3,
    "why": [
-    "FCF yield 12.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.7%/yr to holders (dividend 1.8% + buyback 3.8%)",
-    "Fwd P/E 11.8 vs sector median 21.7",
-    "60% below 52w high, 7% above 52w low",
-    "5-year return -60% — long capitulation"
+    "FCF yield 12.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.6%/yr to holders (dividend 1.8% + buyback 3.8%)",
+    "Fwd P/E 11.9 vs sector median 22.1",
+    "60% below 52w high, 8% above 52w low",
+    "5-year return -58% — long capitulation"
    ],
    "risk": []
   },
   "scan_rank": 4,
-  "scanned": "2026-12-01",
+  "scanned": "2026-12-08",
   "hold": false,
   "dropped": "2026-11-10",
   "readded": "2026-11-24"
@@ -2518,29 +2560,29 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.9,
+   "score": 63.3,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 11.1,
+   "fcf": 11.0,
    "shy": 8.4,
-   "pe": 12.2,
-   "dd": -28.4,
-   "up": 9.8,
+   "pe": 12.4,
+   "dd": -27.2,
+   "up": 8.0,
    "nd": 1.1,
    "why": [
-    "FCF yield 11.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 11.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 8.4%/yr to holders (dividend 0.0% + buyback 8.4%)",
-    "Fwd P/E 12.2 vs sector median 21.7",
-    "28% below 52w high, 48% above 52w low",
-    "5-year return -43% — long capitulation"
+    "Fwd P/E 12.4 vs sector median 22.1",
+    "27% below 52w high, 51% above 52w low",
+    "5-year return -40% — long capitulation"
    ],
    "risk": [
     "Revenue shrinking -0.2% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 39,
-  "scanned": "2026-12-01",
+  "scan_rank": 46,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "JD": {
@@ -2548,36 +2590,35 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "JD.com, Inc. Sponsored ADR",
   "sector": "Retail Trade",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 59.6,
-   "tier": "C",
-   "checks": 4,
+   "score": 61.2,
+   "tier": "B",
+   "checks": 5,
    "timing": "Near lows",
-   "fcf": 7.9,
-   "shy": 9.9,
-   "pe": 8.7,
-   "dd": -22.4,
-   "up": 37.2,
+   "fcf": 8.5,
+   "shy": 10.1,
+   "pe": 8.4,
+   "dd": -24.5,
+   "up": 40.9,
    "nd": -5.3,
    "why": [
-    "FCF yield 7.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.9%/yr to holders (dividend 3.7% + buyback 6.2%)",
-    "Fwd P/E 8.7 vs sector median 17.4",
-    "22% below 52w high, 9% above 52w low",
-    "5-year return -69% — long capitulation"
+    "FCF yield 8.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 10.1%/yr to holders (dividend 3.9% + buyback 6.2%)",
+    "Fwd P/E 8.4 vs sector median 17.2",
+    "24% below 52w high, 6% above 52w low",
+    "5-year return -67% — long capitulation"
    ],
    "risk": [
     "Missed EPS last quarter (-0%)"
    ]
   },
-  "scan_rank": 81,
-  "scanned": "2026-12-01",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 70,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "KGC": {
   "ticker": "KGC",
@@ -2589,29 +2630,29 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.1,
+   "score": 62.5,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 11.5,
+   "fcf": 11.2,
    "shy": 3.2,
-   "pe": 8.2,
-   "dd": -50.3,
-   "up": 69.2,
+   "pe": 8.4,
+   "dd": -49.1,
+   "up": 62.8,
    "nd": -0.4,
    "why": [
-    "FCF yield 11.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 8.2 vs sector median 12.8",
-    "50% below 52w high, 15% above 52w low",
-    "Analysts: 2 Hold / 15 Buy / 1 Sell, avg target +69%",
+    "FCF yield 11.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 8.4 vs sector median 13.2",
+    "49% below 52w high, 18% above 52w low",
+    "Analysts: 2 Hold / 15 Buy / 1 Sell, avg target +63%",
     "Beat EPS by 6% yet stock moved -6.1% — capitulation signature"
    ],
    "risk": [
-    "High beta 1.77"
+    "High beta 1.64"
    ]
   },
-  "scan_rank": 44,
-  "scanned": "2026-12-01",
+  "scan_rank": 59,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "KT": {
@@ -2624,28 +2665,28 @@
   "sector": "Communications",
   "exchange": "NYSE",
   "thesis": {
-   "score": 49.4,
+   "score": 48.1,
    "tier": "C",
    "checks": 3,
    "timing": "Near lows",
-   "fcf": 7.2,
+   "fcf": 7.1,
    "shy": 1.9,
-   "pe": 7.8,
-   "dd": -32.8,
-   "up": 59.2,
+   "pe": 8.0,
+   "dd": -30.5,
+   "up": 55.0,
    "nd": 1.5,
    "why": [
-    "FCF yield 7.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 7.8 vs sector median 10.8",
-    "33% below 52w high, 3% above 52w low",
-    "Analysts: 2 Hold / 19 Buy / 0 Sell, avg target +59%"
+    "FCF yield 7.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 8.0 vs sector median 11.0",
+    "31% below 52w high, 7% above 52w low",
+    "Analysts: 2 Hold / 18 Buy / 0 Sell, avg target +55%"
    ],
    "risk": [
     "Missed EPS last quarter (-14%)"
    ]
   },
-  "scan_rank": 243,
-  "scanned": "2026-12-01",
+  "scan_rank": 279,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -2660,29 +2701,29 @@
   "sector": "Producer Manufacturing",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.1,
+   "score": 64.5,
    "tier": "A",
    "checks": 7,
-   "timing": "Mid-range",
-   "fcf": 10.2,
-   "shy": 9.3,
-   "pe": 12.6,
-   "dd": -34.1,
-   "up": 6.5,
+   "timing": "Turning up",
+   "fcf": 10.4,
+   "shy": 9.4,
+   "pe": 12.3,
+   "dd": -35.4,
+   "up": 8.6,
    "nd": 1.7,
    "why": [
-    "FCF yield 10.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.3%/yr to holders (dividend 4.4% + buyback 5.0%)",
-    "Fwd P/E 12.6 vs sector median 19.0",
-    "34% below 52w high, 36% above 52w low",
-    "5-year return -31% — long capitulation"
+    "FCF yield 10.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.4%/yr to holders (dividend 4.4% + buyback 5.0%)",
+    "Fwd P/E 12.3 vs sector median 18.8",
+    "35% below 52w high, 33% above 52w low",
+    "5-year return -36% — long capitulation"
    ],
    "risk": [
     "Revenue shrinking -0.2% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 37,
-  "scanned": "2026-12-01",
+  "scan_rank": 42,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "LDOS": {
@@ -2695,27 +2736,27 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.9,
+   "score": 63.2,
    "tier": "A",
    "checks": 7,
-   "timing": "Turning up",
-   "fcf": 12.3,
-   "shy": 5.0,
-   "pe": 10.3,
-   "dd": -36.2,
-   "up": 13.8,
+   "timing": "Mid-range",
+   "fcf": 11.6,
+   "shy": 4.9,
+   "pe": 10.9,
+   "dd": -32.8,
+   "up": 7.9,
    "nd": 2.4,
    "why": [
-    "FCF yield 12.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.0%/yr to holders (dividend 1.3% + buyback 3.6%)",
-    "Fwd P/E 10.3 vs sector median 21.7",
-    "36% below 52w high, 32% above 52w low",
+    "FCF yield 11.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 4.9%/yr to holders (dividend 1.2% + buyback 3.6%)",
+    "Fwd P/E 10.9 vs sector median 22.1",
+    "33% below 52w high, 39% above 52w low",
     "Beat EPS by 19% yet stock moved -5.9% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 30,
-  "scanned": "2026-12-01",
+  "scan_rank": 48,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "LEA": {
@@ -2728,27 +2769,27 @@
   "sector": "Producer Manufacturing",
   "exchange": "NYSE",
   "thesis": {
-   "score": 68.5,
+   "score": 69.4,
    "tier": "A",
    "checks": 7,
-   "timing": "Near lows",
-   "fcf": 13.9,
+   "timing": "Still falling",
+   "fcf": 14.4,
    "shy": 8.4,
-   "pe": 6.9,
-   "dd": -30.3,
-   "up": 37.5,
+   "pe": 6.7,
+   "dd": -32.7,
+   "up": 40.7,
    "nd": 1.7,
    "why": [
-    "FCF yield 13.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 8.4%/yr to holders (dividend 2.9% + buyback 5.5%)",
-    "Fwd P/E 6.9 vs sector median 19.0",
-    "30% below 52w high, 3% above 52w low",
-    "5-year return -37% — long capitulation"
+    "FCF yield 14.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 8.4%/yr to holders (dividend 3.0% + buyback 5.5%)",
+    "Fwd P/E 6.7 vs sector median 18.8",
+    "33% below 52w high, 2% above 52w low",
+    "5-year return -44% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 11,
-  "scanned": "2026-12-01",
+  "scan_rank": 9,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "LKQ": {
@@ -2756,27 +2797,27 @@
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "LKQ Corporation",
   "sector": "Consumer Durables",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 59.2,
+   "score": 60.4,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 12.1,
-   "shy": 7.6,
-   "pe": 9.2,
-   "dd": -46.4,
-   "up": 19.9,
+   "fcf": 12.6,
+   "shy": 7.8,
+   "pe": 8.9,
+   "dd": -48.2,
+   "up": 24.1,
    "nd": 3.7,
    "why": [
-    "FCF yield 12.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.6%/yr to holders (dividend 6.0% + buyback 1.6%)",
-    "Fwd P/E 9.2 vs sector median 18.1",
-    "46% below 52w high, 18% above 52w low",
-    "5-year return -65% — long capitulation"
+    "FCF yield 12.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.8%/yr to holders (dividend 6.2% + buyback 1.6%)",
+    "Fwd P/E 8.9 vs sector median 17.4",
+    "48% below 52w high, 14% above 52w low",
+    "5-year return -67% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.7x (author's CMCSA trigger was 2.9x)",
@@ -2784,45 +2825,44 @@
     "Missed EPS last quarter (-15%)"
    ]
   },
-  "scan_rank": 90,
-  "scanned": "2026-12-01",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 77,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "LOGI": {
   "ticker": "LOGI",
   "added": "2026-11-03",
   "source": "scan",
   "status": "active",
-  "misses": 4,
+  "misses": 5,
   "name": "Logitech International S.A.",
   "sector": "Electronic Technology",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 55.1,
+   "score": 52.9,
    "tier": "C",
    "checks": 2,
    "timing": "Mid-range",
-   "fcf": 6.8,
+   "fcf": 6.6,
    "shy": 5.0,
-   "pe": 16.8,
-   "dd": -24.8,
-   "up": 13.2,
+   "pe": 17.4,
+   "dd": -22.4,
+   "up": 9.7,
    "nd": -1.5,
    "why": [
-    "FCF yield 6.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 6.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.0%/yr to holders (dividend 1.6% + buyback 3.4%)",
-    "Fwd P/E 16.8 vs sector median 22.9",
-    "25% below 52w high, 17% above 52w low"
+    "Fwd P/E 17.4 vs sector median 22.9",
+    "22% below 52w high, 21% above 52w low"
    ],
    "risk": [
     "Revenue shrinking -5.6% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 134,
-  "scanned": "2026-12-01",
+  "scan_rank": 168,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "LOPE": {
   "ticker": "LOPE",
@@ -2834,27 +2874,27 @@
   "sector": "Commercial Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 67.4,
+   "score": 67.3,
    "tier": "B",
    "checks": 6,
    "timing": "Still falling",
-   "fcf": 9.5,
+   "fcf": 9.4,
    "shy": 5.1,
    "pe": 10.9,
-   "dd": -39.8,
-   "up": 68.1,
+   "dd": -39.7,
+   "up": 67.7,
    "nd": -0.1,
    "why": [
-    "FCF yield 9.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 9.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.1%/yr to holders (dividend 0.0% + buyback 5.1%)",
-    "Fwd P/E 10.9 vs sector median 16.2",
+    "Fwd P/E 10.9 vs sector median 16.3",
     "40% below 52w high, 2% above 52w low",
     "Analysts: 0 Hold / 3 Buy / 0 Sell, avg target +68%"
    ],
    "risk": []
   },
-  "scan_rank": 16,
-  "scanned": "2026-12-01",
+  "scan_rank": 19,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "LRN": {
@@ -2867,27 +2907,27 @@
   "sector": "Consumer Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 72.9,
+   "score": 71.1,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 15.4,
+   "fcf": 14.5,
    "shy": 4.7,
-   "pe": 9.6,
-   "dd": -25.0,
-   "up": 46.4,
+   "pe": 10.3,
+   "dd": -20.1,
+   "up": 37.4,
    "nd": -0.3,
    "why": [
-    "FCF yield 15.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 14.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.7%/yr to holders (dividend 0.0% + buyback 4.7%)",
-    "Fwd P/E 9.6 vs sector median 18.7",
-    "25% below 52w high, 28% above 52w low",
-    "Analysts: 2 Hold / 3 Buy / 0 Sell, avg target +46%"
+    "Fwd P/E 10.3 vs sector median 19.5",
+    "20% below 52w high, 36% above 52w low",
+    "Analysts: 2 Hold / 3 Buy / 0 Sell, avg target +37%"
    ],
    "risk": []
   },
-  "scan_rank": 5,
-  "scanned": "2026-12-01",
+  "scan_rank": 7,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "LTM": {
@@ -2895,38 +2935,38 @@
   "added": "2026-10-20",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "LATAM Airlines Group SA Sponsored ADR",
   "sector": "Transportation",
   "exchange": "NYSE",
   "thesis": {
-   "score": 56.2,
+   "score": 57.6,
    "tier": "B",
-   "checks": 5,
+   "checks": 6,
    "timing": "Turning up",
-   "fcf": 11.6,
-   "shy": 6.9,
-   "pe": 10.4,
-   "dd": -29.1,
-   "up": 38.6,
+   "fcf": 12.0,
+   "shy": 7.0,
+   "pe": 10.0,
+   "dd": -31.8,
+   "up": 43.7,
    "nd": 1.5,
    "why": [
-    "FCF yield 11.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.9%/yr to holders (dividend 1.9% + buyback 5.0%)",
-    "Fwd P/E 10.4 vs sector median 17.2",
-    "29% below 52w high, 20% above 52w low",
-    "Analysts: 0 Hold / 11 Buy / 0 Sell, avg target +39%"
+    "FCF yield 12.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.0%/yr to holders (dividend 2.0% + buyback 5.0%)",
+    "Fwd P/E 10.0 vs sector median 16.9",
+    "32% below 52w high, 16% above 52w low",
+    "Analysts: 0 Hold / 11 Buy / 0 Sell, avg target +44%"
    ],
    "risk": [
     "Short interest rising 36%"
    ]
   },
-  "scan_rank": 119,
-  "scanned": "2026-12-01",
+  "scan_rank": 106,
+  "scanned": "2026-12-08",
   "hold": true,
   "dropped": "2026-11-10",
   "readded": "2026-11-17",
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "LULU": {
   "ticker": "LULU",
@@ -2938,27 +2978,98 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 67.1,
+   "score": 68.0,
    "tier": "B",
    "checks": 6,
    "timing": "Near lows",
-   "fcf": 11.6,
+   "fcf": 12.1,
    "shy": 4.1,
-   "pe": 10.5,
-   "dd": -55.3,
-   "up": -4.1,
+   "pe": 10.1,
+   "dd": -57.1,
+   "up": 0.1,
    "nd": 0.3,
    "why": [
-    "FCF yield 11.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 12.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.1%/yr to holders (dividend 0.0% + buyback 4.1%)",
-    "Fwd P/E 10.5 vs sector median 16.9",
-    "55% below 52w high, 12% above 52w low",
+    "Fwd P/E 10.1 vs sector median 16.4",
+    "57% below 52w high, 7% above 52w low",
     "5-year return -78% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 20,
-  "scanned": "2026-12-01",
+  "scan_rank": 13,
+  "scanned": "2026-12-08",
+  "hold": false
+ },
+ "LYB": {
+  "ticker": "LYB",
+  "added": "2026-12-08",
+  "source": "scan",
+  "status": "active",
+  "misses": 0,
+  "name": "LyondellBasell Industries NV",
+  "sector": "Process Industries",
+  "exchange": "NYSE",
+  "thesis": {
+   "score": 61.7,
+   "tier": "B",
+   "checks": 6,
+   "timing": "Still falling",
+   "fcf": 14.0,
+   "shy": 5.5,
+   "pe": 6.0,
+   "dd": -36.4,
+   "up": 33.3,
+   "nd": 2.3,
+   "why": [
+    "FCF yield 14.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.5%/yr to holders (dividend 5.0% + buyback 0.6%)",
+    "Fwd P/E 6.0 vs sector median 15.8",
+    "36% below 52w high, 27% above 52w low",
+    "5-year return -40% — long capitulation"
+   ],
+   "risk": [
+    "Revenue shrinking -1.8% y/y — value-trap risk",
+    "Missed EPS last quarter (-1%)"
+   ]
+  },
+  "scan_rank": 66,
+  "scanned": "2026-12-08",
+  "hold": false
+ },
+ "M": {
+  "ticker": "M",
+  "added": "2026-12-08",
+  "source": "scan",
+  "status": "active",
+  "misses": 0,
+  "name": "Macy's, Inc.",
+  "sector": "Retail Trade",
+  "exchange": "NYSE",
+  "thesis": {
+   "score": 66.4,
+   "tier": "B",
+   "checks": 6,
+   "timing": "Still falling",
+   "fcf": 27.8,
+   "shy": 9.0,
+   "pe": 8.4,
+   "dd": -26.5,
+   "up": 17.1,
+   "nd": 2.1,
+   "why": [
+    "FCF yield 27.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.0%/yr to holders (dividend 3.7% + buyback 5.3%)",
+    "Fwd P/E 8.4 vs sector median 17.2",
+    "26% below 52w high, 17% above 52w low",
+    "Beat EPS by 64% yet stock moved -17.5% — capitulation signature"
+   ],
+   "risk": [
+    "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
+   ]
+  },
+  "scan_rank": 23,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "MAT": {
@@ -2966,35 +3077,36 @@
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "Mattel, Inc.",
   "sector": "Consumer Durables",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 60.0,
+   "score": 57.4,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 10.9,
+   "fcf": 10.4,
    "shy": 8.7,
-   "pe": 10.4,
-   "dd": -36.9,
-   "up": 19.3,
+   "pe": 10.8,
+   "dd": -34.3,
+   "up": 14.5,
    "nd": 2.9,
    "why": [
-    "FCF yield 10.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 10.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 8.7%/yr to holders (dividend 0.0% + buyback 8.7%)",
-    "Fwd P/E 10.4 vs sector median 18.1",
-    "37% below 52w high, 14% above 52w low",
-    "5-year return -35% — long capitulation"
+    "Fwd P/E 10.8 vs sector median 17.4",
+    "34% below 52w high, 19% above 52w low",
+    "5-year return -31% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 2.9x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 74,
-  "scanned": "2026-12-01",
-  "hold": false
+  "scan_rank": 109,
+  "scanned": "2026-12-08",
+  "hold": false,
+  "missed_on": "2026-12-08"
  },
  "MBLY": {
   "ticker": "MBLY",
@@ -3006,29 +3118,29 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 58.8,
+   "score": 60.5,
    "tier": "A",
    "checks": 7,
    "timing": "Still falling",
-   "fcf": 8.5,
+   "fcf": 9.2,
    "shy": 0.0,
-   "pe": 9.1,
-   "dd": -68.1,
-   "up": 93.8,
+   "pe": 8.4,
+   "dd": -70.5,
+   "up": 104.3,
    "nd": -11.5,
    "why": [
-    "FCF yield 8.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 9.1 vs sector median 21.7",
-    "68% below 52w high, 5% above 52w low",
-    "5-year return -83% — long capitulation",
-    "Analysts: 13 Hold / 11 Buy / 2 Sell, avg target +94%"
+    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 8.4 vs sector median 22.1",
+    "70% below 52w high, 0% above 52w low",
+    "5-year return -84% — long capitulation",
+    "Analysts: 13 Hold / 11 Buy / 2 Sell, avg target +104%"
    ],
    "risk": [
-    "High beta 1.70"
+    "High beta 1.68"
    ]
   },
-  "scan_rank": 98,
-  "scanned": "2026-12-01",
+  "scan_rank": 75,
+  "scanned": "2026-12-08",
   "hold": false,
   "dropped": "2026-11-17",
   "readded": "2026-12-01"
@@ -3038,25 +3150,25 @@
   "added": "2026-10-13",
   "source": "scan",
   "status": "active",
-  "misses": 5,
+  "misses": 6,
   "name": "MGM Resorts International",
   "sector": "Consumer Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 53.8,
+   "score": 56.3,
    "tier": "C",
    "checks": 4,
    "timing": "Turning up",
-   "fcf": 18.3,
+   "fcf": 19.3,
    "shy": 12.2,
-   "pe": 22.6,
-   "dd": -32.7,
-   "up": 10.0,
+   "pe": 21.4,
+   "dd": -36.3,
+   "up": 16.3,
    "nd": 12.8,
    "why": [
-    "FCF yield 18.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 19.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 12.2%/yr to holders (dividend 0.0% + buyback 12.2%)",
-    "33% below 52w high, 30% above 52w low",
+    "36% below 52w high, 23% above 52w low",
     "Insiders bought $51.7M on the open market (last 90d, 1 buyer(s))"
    ],
    "risk": [
@@ -3064,17 +3176,17 @@
     "Missed EPS last quarter (-406%)"
    ]
   },
-  "scan_rank": 156,
-  "scanned": "2026-12-01",
+  "scan_rank": 123,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "MMS": {
   "ticker": "MMS",
   "added": "2026-09-29",
   "source": "scan",
-  "status": "active",
-  "misses": 2,
+  "status": "dropped",
+  "misses": 3,
   "name": "MAXIMUS, Inc.",
   "sector": "Commercial Services",
   "exchange": "NYSE",
@@ -3103,7 +3215,8 @@
   "scan_rank": null,
   "scanned": "2026-11-17",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08",
+  "dropped": "2026-12-08"
  },
  "MPC": {
   "ticker": "MPC",
@@ -3115,27 +3228,27 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.8,
+   "score": 63.6,
    "tier": "A",
    "checks": 7,
    "timing": "Mid-range",
-   "fcf": 20.6,
+   "fcf": 20.7,
    "shy": 7.7,
-   "pe": 5.5,
-   "dd": -24.8,
-   "up": 23.9,
+   "pe": 5.6,
+   "dd": -25.0,
+   "up": 22.1,
    "nd": 0.8,
    "why": [
-    "FCF yield 20.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 20.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 7.7%/yr to holders (dividend 1.1% + buyback 6.6%)",
-    "Fwd P/E 5.5 vs sector median 7.7",
-    "25% below 52w high, 130% above 52w low",
-    "Analysts: 11 Hold / 7 Buy / 0 Sell, avg target +24%"
+    "Fwd P/E 5.6 vs sector median 7.6",
+    "25% below 52w high, 129% above 52w low",
+    "Analysts: 12 Hold / 6 Buy / 0 Sell, avg target +22%"
    ],
    "risk": []
   },
-  "scan_rank": 40,
-  "scanned": "2026-12-01",
+  "scan_rank": 44,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "MTCH": {
@@ -3148,27 +3261,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 61.5,
+   "score": 61.6,
    "tier": "A",
    "checks": 7,
    "timing": "Mid-range",
    "fcf": 11.9,
    "shy": 9.4,
    "pe": 15.1,
-   "dd": -9.7,
-   "up": 6.8,
+   "dd": -9.8,
+   "up": 6.9,
    "nd": 2.5,
    "why": [
     "FCF yield 11.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 9.4%/yr to holders (dividend 1.9% + buyback 7.5%)",
-    "Fwd P/E 15.1 vs sector median 21.7",
+    "Fwd P/E 15.1 vs sector median 22.1",
     "5-year return -68% — long capitulation",
     "Beat EPS by 2% yet stock moved -7.0% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 58,
-  "scanned": "2026-12-01",
+  "scan_rank": 67,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "NICE": {
@@ -3181,27 +3294,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 75.0,
+   "score": 76.2,
    "tier": "A",
    "checks": 7,
    "timing": "Near lows",
-   "fcf": 10.8,
+   "fcf": 11.3,
    "shy": 4.5,
-   "pe": 8.0,
-   "dd": -33.9,
-   "up": 41.6,
+   "pe": 7.8,
+   "dd": -35.8,
+   "up": 45.8,
    "nd": -0.3,
    "why": [
-    "FCF yield 10.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 11.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.5%/yr to holders (dividend 0.0% + buyback 4.5%)",
-    "Fwd P/E 8.0 vs sector median 21.7",
-    "34% below 52w high, 8% above 52w low",
-    "5-year return -69% — long capitulation"
+    "Fwd P/E 7.8 vs sector median 22.1",
+    "36% below 52w high, 5% above 52w low",
+    "5-year return -70% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 2,
-  "scanned": "2026-12-01",
+  "scan_rank": 3,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "NTCT": {
@@ -3209,32 +3322,32 @@
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 3,
   "name": "NetScout Systems, Inc.",
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 53.4,
-   "tier": "B",
-   "checks": 5,
+   "score": 51.3,
+   "tier": "C",
+   "checks": 4,
    "timing": "Mid-range",
-   "fcf": 10.1,
+   "fcf": 9.4,
    "shy": 0.8,
-   "pe": 12.3,
-   "dd": -25.6,
-   "up": 26.1,
+   "pe": 13.2,
+   "dd": -20.6,
+   "up": 18.2,
    "nd": -2.4,
    "why": [
-    "FCF yield 10.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 12.3 vs sector median 21.7",
-    "26% below 52w high, 29% above 52w low"
+    "FCF yield 9.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 13.2 vs sector median 22.1",
+    "21% below 52w high, 37% above 52w low"
    ],
    "risk": []
   },
-  "scan_rank": 163,
-  "scanned": "2026-12-01",
+  "scan_rank": 197,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "NTES": {
   "ticker": "NTES",
@@ -3246,28 +3359,28 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 62.7,
+   "score": 62.9,
    "tier": "C",
    "checks": 3,
    "timing": "Near lows",
-   "fcf": 10.3,
+   "fcf": 10.6,
    "shy": 2.8,
    "pe": 12.1,
-   "dd": -29.2,
-   "up": 41.8,
+   "dd": -29.9,
+   "up": 42.9,
    "nd": -4.0,
    "why": [
-    "FCF yield 10.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 12.1 vs sector median 21.7",
-    "29% below 52w high, 7% above 52w low",
-    "Analysts: 2 Hold / 31 Buy / 0 Sell, avg target +42%"
+    "FCF yield 10.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 12.1 vs sector median 22.1",
+    "30% below 52w high, 6% above 52w low",
+    "Analysts: 2 Hold / 32 Buy / 0 Sell, avg target +43%"
    ],
    "risk": [
     "Missed EPS last quarter (-13%)"
    ]
   },
-  "scan_rank": 50,
-  "scanned": "2026-12-01",
+  "scan_rank": 52,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -3282,28 +3395,28 @@
   "sector": "Health Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 57.3,
+   "score": 57.1,
    "tier": "B",
    "checks": 5,
    "timing": "Turning up",
-   "fcf": 6.1,
+   "fcf": 6.0,
    "shy": 3.0,
    "pe": 12.0,
-   "dd": -35.9,
-   "up": 30.4,
+   "dd": -36.2,
+   "up": 31.2,
    "nd": 0.5,
    "why": [
-    "FCF yield 6.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 12.0 vs sector median 22.0",
-    "36% below 52w high, 17% above 52w low",
-    "Analysts: 4 Hold / 3 Buy / 0 Sell, avg target +30%"
+    "FCF yield 6.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 12.0 vs sector median 22.2",
+    "36% below 52w high, 16% above 52w low",
+    "Analysts: 4 Hold / 3 Buy / 0 Sell, avg target +31%"
    ],
    "risk": [
     "Short interest rising 28%"
    ]
   },
-  "scan_rank": 114,
-  "scanned": "2026-12-01",
+  "scan_rank": 113,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-24",
   "dropped": "2026-11-24"
@@ -3318,29 +3431,29 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.4,
+   "score": 63.0,
    "tier": "B",
    "checks": 5,
    "timing": "Turning up",
-   "fcf": 13.4,
-   "shy": 4.9,
-   "pe": 6.6,
-   "dd": -39.2,
-   "up": 52.5,
+   "fcf": 13.3,
+   "shy": 5.1,
+   "pe": 6.7,
+   "dd": -38.5,
+   "up": 48.7,
    "nd": -0.4,
    "why": [
-    "FCF yield 13.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 4.9%/yr to holders (dividend 1.1% + buyback 3.8%)",
-    "Fwd P/E 6.6 vs sector median 12.8",
-    "39% below 52w high, 20% above 52w low",
-    "Analysts: 1 Hold / 8 Buy / 0 Sell, avg target +53%"
+    "FCF yield 13.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.1%/yr to holders (dividend 1.3% + buyback 3.8%)",
+    "Fwd P/E 6.7 vs sector median 13.2",
+    "39% below 52w high, 22% above 52w low",
+    "Analysts: 1 Hold / 8 Buy / 0 Sell, avg target +49%"
    ],
    "risk": [
-    "High beta 1.88"
+    "High beta 1.78"
    ]
   },
-  "scan_rank": 42,
-  "scanned": "2026-12-01",
+  "scan_rank": 50,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "OSK": {
@@ -3348,35 +3461,35 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 5,
+  "misses": 6,
   "name": "Oshkosh Corp",
   "sector": "Consumer Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 51.9,
+   "score": 53.9,
    "tier": "C",
    "checks": 3,
    "timing": "Turning up",
-   "fcf": 10.8,
+   "fcf": 11.3,
    "shy": 4.7,
-   "pe": 15.9,
-   "dd": -20.9,
-   "up": 10.1,
+   "pe": 15.4,
+   "dd": -24.5,
+   "up": 15.3,
    "nd": 0.5,
    "why": [
-    "FCF yield 10.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 11.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.7%/yr to holders (dividend 1.6% + buyback 3.1%)",
-    "EV/EBITDA 8.9 vs sector median 12.3",
-    "21% below 52w high, 22% above 52w low"
+    "EV/EBITDA 8.5 vs sector median 12.5",
+    "25% below 52w high, 17% above 52w low"
    ],
    "risk": [
     "Missed EPS last quarter (-21%)"
    ]
   },
-  "scan_rank": 185,
-  "scanned": "2026-12-01",
+  "scan_rank": 158,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "OTEX": {
   "ticker": "OTEX",
@@ -3388,30 +3501,30 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 66.0,
+   "score": 68.6,
    "tier": "B",
    "checks": 5,
-   "timing": "Mid-range",
-   "fcf": 14.3,
-   "shy": 9.4,
-   "pe": 6.2,
-   "dd": -29.8,
-   "up": 14.6,
+   "timing": "Still falling",
+   "fcf": 15.2,
+   "shy": 9.7,
+   "pe": 5.8,
+   "dd": -34.4,
+   "up": 22.7,
    "nd": 2.8,
    "why": [
-    "FCF yield 14.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.4%/yr to holders (dividend 4.5% + buyback 5.0%)",
-    "Fwd P/E 6.2 vs sector median 21.7",
-    "30% below 52w high, 21% above 52w low",
-    "5-year return -51% — long capitulation"
+    "FCF yield 15.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.7%/yr to holders (dividend 4.8% + buyback 5.0%)",
+    "Fwd P/E 5.8 vs sector median 22.1",
+    "34% below 52w high, 13% above 52w low",
+    "5-year return -54% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 2.8x (author's CMCSA trigger was 2.9x)",
     "Revenue shrinking -2.8% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 23,
-  "scanned": "2026-12-01",
+  "scan_rank": 11,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "PARR": {
@@ -3424,29 +3537,29 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 67.8,
-   "tier": "A",
-   "checks": 7,
-   "timing": "Still falling",
-   "fcf": 33.4,
+   "score": 65.5,
+   "tier": "B",
+   "checks": 6,
+   "timing": "Mid-range",
+   "fcf": 31.2,
    "shy": 10.1,
-   "pe": 2.4,
-   "dd": -31.8,
-   "up": 49.8,
+   "pe": 2.5,
+   "dd": -27.0,
+   "up": 35.5,
    "nd": 0.3,
    "why": [
-    "FCF yield 33.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 31.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 10.1%/yr to holders (dividend 0.0% + buyback 10.1%)",
-    "Fwd P/E 2.4 vs sector median 7.7",
-    "32% below 52w high, 80% above 52w low",
-    "Analysts: 4 Hold / 3 Buy / 0 Sell, avg target +50%"
+    "Fwd P/E 2.5 vs sector median 7.6",
+    "27% below 52w high, 93% above 52w low",
+    "Analysts: 4 Hold / 3 Buy / 0 Sell, avg target +35%"
    ],
    "risk": [
     "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
    ]
   },
-  "scan_rank": 14,
-  "scanned": "2026-12-01",
+  "scan_rank": 31,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "PBF": {
@@ -3454,114 +3567,113 @@
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "PBF Energy, Inc.",
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 61.0,
+   "score": 59.8,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 37.4,
+   "fcf": 36.3,
    "shy": 1.9,
    "pe": 2.3,
-   "dd": -36.1,
-   "up": 34.3,
+   "dd": -34.1,
+   "up": 26.2,
    "nd": 0.0,
    "why": [
-    "FCF yield 37.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 2.3 vs sector median 7.7",
-    "36% below 52w high, 130% above 52w low",
-    "Analysts: 11 Hold / 2 Buy / 3 Sell, avg target +34%"
+    "FCF yield 36.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 2.3 vs sector median 7.6",
+    "34% below 52w high, 138% above 52w low",
+    "Analysts: 11 Hold / 2 Buy / 3 Sell, avg target +26%"
    ],
    "risk": [
     "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
    ]
   },
-  "scan_rank": 63,
-  "scanned": "2026-12-01",
-  "hold": false
+  "scan_rank": 84,
+  "scanned": "2026-12-08",
+  "hold": false,
+  "missed_on": "2026-12-08"
  },
  "PBH": {
   "ticker": "PBH",
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 3,
   "name": "Prestige Consumer Healthcare Inc",
   "sector": "Health Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 51.0,
+   "score": 52.4,
    "tier": "C",
    "checks": 3,
    "timing": "Turning up",
-   "fcf": 8.8,
+   "fcf": 9.0,
    "shy": 4.4,
-   "pe": 11.4,
-   "dd": -27.5,
-   "up": 26.6,
+   "pe": 11.1,
+   "dd": -29.3,
+   "up": 29.9,
    "nd": 6.3,
    "why": [
-    "FCF yield 8.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 9.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.4%/yr to holders (dividend 0.0% + buyback 4.4%)",
-    "Fwd P/E 11.4 vs sector median 22.0",
-    "27% below 52w high, 23% above 52w low",
-    "Analysts: 2 Hold / 4 Buy / 0 Sell, avg target +27%"
+    "Fwd P/E 11.1 vs sector median 22.2",
+    "29% below 52w high, 20% above 52w low",
+    "Analysts: 2 Hold / 4 Buy / 0 Sell, avg target +30%"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 6.3x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 213,
-  "scanned": "2026-12-01",
+  "scan_rank": 178,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "PBR": {
   "ticker": "PBR",
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "Petroleo Brasileiro SA Sponsored ADR",
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 60.2,
+   "score": 60.3,
    "tier": "B",
    "checks": 5,
    "timing": "Still falling",
-   "fcf": 20.0,
-   "shy": 7.4,
-   "pe": 3.3,
-   "dd": -40.1,
-   "up": 42.2,
+   "fcf": 19.7,
+   "shy": 7.0,
+   "pe": 3.5,
+   "dd": -36.9,
+   "up": 24.7,
    "nd": 1.0,
    "why": [
-    "FCF yield 20.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.4%/yr to holders (dividend 7.4% + buyback 0.0%)",
-    "Fwd P/E 3.3 vs sector median 7.5",
-    "40% below 52w high, 38% above 52w low",
-    "Analysts: 5 Hold / 13 Buy / 0 Sell, avg target +42%"
+    "FCF yield 19.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.0%/yr to holders (dividend 7.0% + buyback 0.0%)",
+    "Fwd P/E 3.5 vs sector median 7.6",
+    "37% below 52w high, 46% above 52w low",
+    "Analysts: 6 Hold / 11 Buy / 0 Sell, avg target +25%"
    ],
    "risk": [
-    "Missed EPS last quarter (-9%)",
-    "Short interest rising 50%"
+    "Missed EPS last quarter (-9%)"
    ]
   },
-  "scan_rank": null,
-  "scanned": "2026-11-24",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 78,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "PBR.A": {
   "ticker": "PBR.A",
   "added": "2026-11-10",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "Petroleo Brasileiro SA Sponsored ADR Pfd",
   "sector": "Energy Minerals",
   "exchange": "NYSE",
@@ -3587,45 +3699,46 @@
     "Missed EPS last quarter (-9%)"
    ]
   },
-  "scan_rank": 49,
+  "scan_rank": null,
   "scanned": "2026-12-01",
-  "hold": false
+  "hold": false,
+  "missed_on": "2026-12-08"
  },
  "PEGA": {
   "ticker": "PEGA",
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Pegasystems Inc.",
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 58.0,
+   "score": 58.9,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 9.2,
+   "fcf": 9.4,
    "shy": 1.5,
-   "pe": 14.1,
-   "dd": -53.6,
-   "up": 39.8,
+   "pe": 13.8,
+   "dd": -54.6,
+   "up": 42.7,
    "nd": -1.0,
    "why": [
-    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 14.1 vs sector median 21.7",
-    "54% below 52w high, 17% above 52w low",
-    "5-year return -50% — long capitulation",
-    "Analysts: 9 Hold / 3 Buy / 0 Sell, avg target +40%"
+    "FCF yield 9.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 13.8 vs sector median 22.1",
+    "55% below 52w high, 14% above 52w low",
+    "5-year return -49% — long capitulation",
+    "Analysts: 8 Hold / 3 Buy / 0 Sell, avg target +43%"
    ],
    "risk": [
     "Missed EPS last quarter (-23%)"
    ]
   },
-  "scan_rank": 109,
-  "scanned": "2026-12-01",
+  "scan_rank": 96,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "PEP": {
   "ticker": "PEP",
@@ -3643,25 +3756,24 @@
   "name": "PepsiCo, Inc.",
   "sector": "Consumer Non-Durables",
   "thesis": {
-   "score": 52.2,
+   "score": 50.8,
    "tier": "C",
    "checks": 3,
    "timing": "Turning up",
-   "fcf": 5.7,
+   "fcf": 5.6,
    "shy": 4.6,
-   "pe": 16.1,
-   "dd": -21.0,
-   "up": 3.0,
+   "pe": 16.4,
+   "dd": -19.7,
+   "up": 1.4,
    "nd": 2.0,
    "why": [
-    "Returns 4.6%/yr to holders (dividend 4.3% + buyback 0.4%)",
-    "21% below 52w high, 10% above 52w low",
+    "Returns 4.6%/yr to holders (dividend 4.2% + buyback 0.4%)",
     "Insiders bought $23.7M on the open market (last 90d, 1 buyer(s))"
    ],
    "risk": []
   },
-  "scan_rank": 177,
-  "scanned": "2026-10-27",
+  "scan_rank": 208,
+  "scanned": "2026-12-08",
   "pinned": true
  },
  "PHI": {
@@ -3674,22 +3786,22 @@
   "sector": "Communications",
   "exchange": "NYSE",
   "thesis": {
-   "score": 65.3,
+   "score": 66.0,
    "tier": "B",
    "checks": 6,
    "timing": "Still falling",
-   "fcf": 21.0,
-   "shy": 7.2,
-   "pe": 6.5,
-   "dd": -38.9,
-   "up": 46.2,
+   "fcf": 22.0,
+   "shy": 7.5,
+   "pe": 6.3,
+   "dd": -40.9,
+   "up": 51.2,
    "nd": 3.0,
    "why": [
-    "FCF yield 21.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.2%/yr to holders (dividend 7.2% + buyback 0.0%)",
-    "Fwd P/E 6.5 vs sector median 10.8",
-    "39% below 52w high, 2% above 52w low",
-    "5-year return -55% — long capitulation"
+    "FCF yield 22.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.5%/yr to holders (dividend 7.5% + buyback 0.0%)",
+    "Fwd P/E 6.3 vs sector median 11.0",
+    "41% below 52w high, 4% above 52w low",
+    "5-year return -57% — long capitulation"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.0x (author's CMCSA trigger was 2.9x)",
@@ -3697,8 +3809,8 @@
     "Short interest rising 97%"
    ]
   },
-  "scan_rank": 27,
-  "scanned": "2026-12-01",
+  "scan_rank": 25,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "PHIN": {
@@ -3741,37 +3853,37 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Pinterest, Inc.",
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 50.9,
+   "score": 50.3,
    "tier": "C",
    "checks": 4,
    "timing": "Mid-range",
-   "fcf": 11.0,
+   "fcf": 10.9,
    "shy": 1.4,
-   "pe": 10.3,
-   "dd": -28.2,
-   "up": 24.1,
+   "pe": 10.7,
+   "dd": -27.5,
+   "up": 23.0,
    "nd": -0.9,
    "why": [
-    "FCF yield 11.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 10.3 vs sector median 21.7",
-    "28% below 52w high, 45% above 52w low",
-    "5-year return -51% — long capitulation",
-    "Analysts: 21 Hold / 17 Buy / 0 Sell, avg target +24%"
+    "FCF yield 10.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 10.7 vs sector median 22.1",
+    "28% below 52w high, 46% above 52w low",
+    "5-year return -47% — long capitulation",
+    "Analysts: 22 Hold / 17 Buy / 0 Sell, avg target +23%"
    ],
    "risk": [
-    "High beta 1.66",
+    "High beta 1.67",
     "Missed EPS last quarter (-5%)"
    ]
   },
-  "scan_rank": 214,
-  "scanned": "2026-12-01",
+  "scan_rank": 225,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "PLNT": {
   "ticker": "PLNT",
@@ -3820,29 +3932,30 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 51.5,
+   "score": 53.2,
    "tier": "C",
-   "checks": 3,
+   "checks": 4,
    "timing": "Turning up",
-   "fcf": 15.6,
+   "fcf": 16.4,
    "shy": 15.0,
-   "pe": 12.4,
-   "dd": -28.6,
-   "up": 18.4,
+   "pe": 11.8,
+   "dd": -32.0,
+   "up": 24.3,
    "nd": 5.3,
    "why": [
-    "FCF yield 15.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 16.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 15.0%/yr to holders (dividend 0.0% + buyback 15.0%)",
-    "Fwd P/E 12.4 vs sector median 16.9",
-    "29% below 52w high, 17% above 52w low"
+    "Fwd P/E 11.8 vs sector median 16.4",
+    "32% below 52w high, 12% above 52w low",
+    "Analysts: 1 Hold / 5 Buy / 0 Sell, avg target +24%"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 5.3x (author's CMCSA trigger was 2.9x)",
     "Revenue shrinking -0.5% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 193,
-  "scanned": "2026-12-01",
+  "scan_rank": 165,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-10",
   "dropped": "2026-11-10"
@@ -3857,28 +3970,28 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.5,
+   "score": 55.8,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 16.1,
+   "fcf": 15.2,
    "shy": 14.1,
-   "pe": 8.0,
-   "dd": -4.4,
-   "up": -4.5,
-   "nd": 3.4,
+   "pe": 7.9,
+   "dd": -5.2,
+   "up": 5.6,
+   "nd": 3.6,
    "why": [
-    "FCF yield 16.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 15.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 14.1%/yr to holders (dividend 0.2% + buyback 14.0%)",
-    "Fwd P/E 8.0 vs sector median 16.9",
+    "Fwd P/E 7.9 vs sector median 16.4",
     "Insiders bought $1.0M on the open market (last 90d, 1 buyer(s))"
    ],
    "risk": [
-    "Leverage: net debt/EBITDA 3.4x (author's CMCSA trigger was 2.9x)"
+    "Leverage: net debt/EBITDA 3.6x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 83,
-  "scanned": "2026-12-01",
+  "scan_rank": 129,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-10-27",
   "dropped": "2026-10-27"
@@ -3893,26 +4006,26 @@
   "sector": "Commercial Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 61.7,
+   "score": 62.1,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 12.8,
+   "fcf": 13.1,
    "shy": 8.3,
-   "pe": 10.6,
-   "dd": -7.5,
-   "up": -3.0,
+   "pe": 10.3,
+   "dd": -7.9,
+   "up": -0.8,
    "nd": 0.5,
    "why": [
-    "FCF yield 12.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 8.3%/yr to holders (dividend 0.9% + buyback 7.4%)",
-    "Fwd P/E 10.6 vs sector median 16.2",
-    "5-year return -68% — long capitulation"
+    "FCF yield 13.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 8.3%/yr to holders (dividend 1.0% + buyback 7.4%)",
+    "Fwd P/E 10.3 vs sector median 16.3",
+    "5-year return -69% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 56,
-  "scanned": "2026-12-01",
+  "scan_rank": 62,
+  "scanned": "2026-12-08",
   "author": {
    "date": "2026-06-16",
    "entry": 41.5,
@@ -3931,62 +4044,64 @@
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.8,
+   "score": 52.7,
    "tier": "A",
    "checks": 7,
    "timing": "Mid-range",
-   "fcf": 10.2,
-   "shy": 7.2,
-   "pe": 13.7,
-   "dd": -28.8,
-   "up": 40.1,
+   "fcf": 9.5,
+   "shy": 7.4,
+   "pe": 14.7,
+   "dd": -23.8,
+   "up": 30.9,
    "nd": 2.4,
    "why": [
-    "FCF yield 10.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.2%/yr to holders (dividend 0.4% + buyback 6.8%)",
-    "Fwd P/E 13.7 vs sector median 21.7",
-    "29% below 52w high, 189% above 52w low",
-    "5-year return -69% — long capitulation"
+    "FCF yield 9.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.4%/yr to holders (dividend 0.5% + buyback 6.8%)",
+    "Fwd P/E 14.7 vs sector median 22.1",
+    "24% below 52w high, 210% above 52w low",
+    "5-year return -64% — long capitulation"
    ],
-   "risk": []
+   "risk": [
+    "High beta 1.53"
+   ]
   },
-  "scan_rank": 97,
-  "scanned": "2026-12-01",
+  "scan_rank": 172,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "RSI": {
   "ticker": "RSI",
   "added": "2026-11-03",
   "source": "scan",
-  "status": "active",
-  "misses": 2,
+  "status": "dropped",
+  "misses": 3,
   "name": "Rush Street Interactive, Inc.",
   "sector": "Consumer Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 60.8,
+   "score": 56.5,
    "tier": "C",
    "checks": 4,
-   "timing": "Still falling",
-   "fcf": 7.8,
+   "timing": "Mid-range",
+   "fcf": 7.0,
    "shy": 0.0,
-   "pe": 19.1,
-   "dd": -66.1,
-   "up": 92.9,
+   "pe": 21.5,
+   "dd": -61.9,
+   "up": 71.8,
    "nd": -1.8,
    "why": [
-    "FCF yield 7.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "66% below 52w high, 7% above 52w low",
-    "5-year return -36% — long capitulation",
-    "Analysts: 3 Hold / 11 Buy / 0 Sell, avg target +93%",
+    "FCF yield 7.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "62% below 52w high, 21% above 52w low",
+    "Analysts: 2 Hold / 12 Buy / 0 Sell, avg target +72%",
     "Insiders bought $147.3K on the open market (last 90d, 2 buyer(s))"
    ],
    "risk": []
   },
-  "scan_rank": 67,
-  "scanned": "2026-12-01",
+  "scan_rank": 120,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08",
+  "dropped": "2026-12-08"
  },
  "SBLK": {
   "ticker": "SBLK",
@@ -3998,29 +4113,29 @@
   "sector": "Transportation",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 64.4,
+   "score": 62.6,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 9.7,
-   "shy": 10.3,
-   "pe": 6.0,
-   "dd": -18.5,
-   "up": 33.0,
+   "fcf": 9.2,
+   "shy": 10.2,
+   "pe": 6.3,
+   "dd": -14.1,
+   "up": 26.2,
    "nd": 0.7,
    "why": [
-    "FCF yield 9.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 10.3%/yr to holders (dividend 6.8% + buyback 3.6%)",
-    "Fwd P/E 6.0 vs sector median 17.2",
-    "Analysts: 0 Hold / 10 Buy / 0 Sell, avg target +33%",
+    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 10.2%/yr to holders (dividend 6.7% + buyback 3.6%)",
+    "Fwd P/E 6.3 vs sector median 16.9",
+    "Analysts: 0 Hold / 10 Buy / 0 Sell, avg target +26%",
     "Insiders bought $4.8M on the open market (last 90d, 8 buyer(s))"
    ],
    "risk": [
     "Missed EPS last quarter (-4%)"
    ]
   },
-  "scan_rank": 34,
-  "scanned": "2026-12-01",
+  "scan_rank": 58,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "SBSW": {
@@ -4033,29 +4148,29 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 69.2,
+   "score": 67.6,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 14.6,
-   "shy": 7.8,
-   "pe": 3.7,
-   "dd": -61.3,
-   "up": 66.1,
+   "fcf": 13.9,
+   "shy": 7.3,
+   "pe": 3.9,
+   "dd": -59.0,
+   "up": 55.6,
    "nd": 0.3,
    "why": [
-    "FCF yield 14.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.8%/yr to holders (dividend 7.8% + buyback 0.0%)",
-    "Fwd P/E 3.7 vs sector median 12.8",
-    "61% below 52w high, 16% above 52w low",
-    "5-year return -35% — long capitulation"
+    "FCF yield 13.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.3%/yr to holders (dividend 7.3% + buyback 0.0%)",
+    "Fwd P/E 3.9 vs sector median 13.2",
+    "59% below 52w high, 22% above 52w low",
+    "5-year return -32% — long capitulation"
    ],
    "risk": [
-    "High beta 2.13"
+    "High beta 1.94"
    ]
   },
-  "scan_rank": 9,
-  "scanned": "2026-12-01",
+  "scan_rank": 14,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "SFD": {
@@ -4068,29 +4183,29 @@
   "sector": "Consumer Non-Durables",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 62.6,
+   "score": 62.4,
    "tier": "B",
    "checks": 5,
-   "timing": "Near lows",
-   "fcf": 12.2,
-   "shy": 6.3,
-   "pe": 10.5,
-   "dd": -37.1,
-   "up": 23.1,
+   "timing": "Turning up",
+   "fcf": 11.9,
+   "shy": 6.5,
+   "pe": 10.7,
+   "dd": -35.9,
+   "up": 20.7,
    "nd": 0.8,
    "why": [
-    "FCF yield 12.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.3%/yr to holders (dividend 6.3% + buyback 0.0%)",
-    "Fwd P/E 10.5 vs sector median 16.9",
-    "37% below 52w high, 5% above 52w low",
-    "Analysts: 3 Hold / 3 Buy / 0 Sell, avg target +23%"
+    "FCF yield 11.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 6.5%/yr to holders (dividend 6.5% + buyback 0.0%)",
+    "Fwd P/E 10.7 vs sector median 16.4",
+    "36% below 52w high, 7% above 52w low",
+    "Analysts: 3 Hold / 3 Buy / 0 Sell, avg target +21%"
    ],
    "risk": [
     "Revenue shrinking -1.6% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 51,
-  "scanned": "2026-12-01",
+  "scan_rank": 60,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "SIG": {
@@ -4098,34 +4213,35 @@
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "Signet Jewelers Limited",
   "sector": "Retail Trade",
   "exchange": "NYSE",
   "thesis": {
-   "score": 62.7,
-   "tier": "B",
-   "checks": 6,
+   "score": 65.0,
+   "tier": "A",
+   "checks": 7,
    "timing": "Mid-range",
-   "fcf": 14.0,
-   "shy": 7.9,
+   "fcf": 13.9,
+   "shy": 7.8,
    "pe": 8.8,
-   "dd": -20.7,
-   "up": 24.0,
-   "nd": 1.1,
+   "dd": -21.2,
+   "up": 26.5,
+   "nd": 1.3,
    "why": [
-    "FCF yield 14.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.9%/yr to holders (dividend 1.4% + buyback 6.5%)",
-    "Fwd P/E 8.8 vs sector median 17.5",
-    "21% below 52w high, 43% above 52w low",
-    "Analysts: 8 Hold / 3 Buy / 0 Sell, avg target +24%"
+    "FCF yield 13.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.8%/yr to holders (dividend 1.3% + buyback 6.5%)",
+    "Fwd P/E 8.8 vs sector median 17.2",
+    "21% below 52w high, 42% above 52w low",
+    "Analysts: 8 Hold / 3 Buy / 0 Sell, avg target +27%"
    ],
-   "risk": []
+   "risk": [
+    "Revenue shrinking -0.7% y/y — value-trap risk"
+   ]
   },
-  "scan_rank": null,
-  "scanned": "2026-11-24",
-  "hold": true,
-  "missed_on": "2026-12-01"
+  "scan_rank": 39,
+  "scanned": "2026-12-08",
+  "hold": true
  },
  "SNDK": {
   "ticker": "SNDK",
@@ -4137,29 +4253,29 @@
   "sector": "Electronic Technology",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 59.3,
+   "score": 59.0,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 17.0,
+   "fcf": 16.8,
    "shy": 0.0,
    "pe": 3.2,
-   "dd": -69.5,
-   "up": 186.5,
+   "dd": -69.1,
+   "up": 179.9,
    "nd": -0.2,
    "why": [
-    "FCF yield 17.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 16.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Fwd P/E 3.2 vs sector median 22.9",
-    "69% below 52w high, 283% above 52w low",
-    "Analysts: 5 Hold / 25 Buy / 0 Sell, avg target +187%",
+    "69% below 52w high, 264% above 52w low",
+    "Analysts: 6 Hold / 25 Buy / 0 Sell, avg target +180%",
     "Beat EPS by 6% yet stock moved -18.1% — capitulation signature"
    ],
    "risk": [
-    "High beta 3.34"
+    "High beta 3.39"
    ]
   },
-  "scan_rank": 88,
-  "scanned": "2026-12-01",
+  "scan_rank": 94,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-12-01",
   "dropped": "2026-12-01"
@@ -4174,25 +4290,25 @@
   "sector": "Health Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 54.5,
+   "score": 53.6,
    "tier": "C",
    "checks": 3,
    "timing": "Turning up",
-   "fcf": 6.6,
+   "fcf": 6.4,
    "shy": 5.2,
-   "pe": 14.6,
-   "dd": -16.4,
-   "up": 4.2,
+   "pe": 14.9,
+   "dd": -14.5,
+   "up": 1.9,
    "nd": 1.8,
    "why": [
-    "FCF yield 6.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.2%/yr to holders (dividend 2.5% + buyback 2.8%)",
-    "Fwd P/E 14.6 vs sector median 22.0"
+    "FCF yield 6.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.2%/yr to holders (dividend 2.4% + buyback 2.8%)",
+    "Fwd P/E 14.9 vs sector median 22.2"
    ],
    "risk": []
   },
-  "scan_rank": 144,
-  "scanned": "2026-12-01",
+  "scan_rank": 160,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-12-01",
   "dropped": "2026-12-01"
@@ -4202,7 +4318,7 @@
   "added": "2026-10-04",
   "source": "scan",
   "status": "active",
-  "misses": 6,
+  "misses": 7,
   "name": "Sanofi SA Sponsored ADR",
   "sector": "Health Technology",
   "exchange": "NASDAQ",
@@ -4229,7 +4345,7 @@
   "scan_rank": null,
   "scanned": "2026-11-03",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "SONY": {
   "ticker": "SONY",
@@ -4280,28 +4396,28 @@
   "sector": "Process Industries",
   "exchange": "NYSE",
   "thesis": {
-   "score": 68.5,
+   "score": 67.6,
    "tier": "C",
    "checks": 4,
-   "timing": "Still falling",
-   "fcf": 18.6,
-   "shy": 3.3,
-   "pe": 6.7,
-   "dd": -51.1,
-   "up": 57.6,
+   "timing": "Near lows",
+   "fcf": 18.4,
+   "shy": 3.2,
+   "pe": 6.8,
+   "dd": -50.8,
+   "up": 52.2,
    "nd": 0.2,
    "why": [
-    "FCF yield 18.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 6.7 vs sector median 16.0",
-    "51% below 52w high, 8% above 52w low",
-    "Analysts: 6 Hold / 8 Buy / 0 Sell, avg target +58%"
+    "FCF yield 18.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 6.8 vs sector median 15.8",
+    "51% below 52w high, 9% above 52w low",
+    "Analysts: 5 Hold / 8 Buy / 0 Sell, avg target +52%"
    ],
    "risk": [
     "Missed EPS last quarter (-7%)"
    ]
   },
-  "scan_rank": 12,
-  "scanned": "2026-12-01",
+  "scan_rank": 15,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "ST": {
@@ -4309,34 +4425,33 @@
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "Sensata Technologies Holding PLC",
   "sector": "Electronic Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.9,
+   "score": 60.5,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 11.3,
+   "fcf": 11.4,
    "shy": 3.7,
-   "pe": 10.0,
-   "dd": -28.0,
-   "up": 32.2,
+   "pe": 9.8,
+   "dd": -29.1,
+   "up": 34.3,
    "nd": 2.3,
    "why": [
-    "FCF yield 11.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 10.0 vs sector median 22.9",
-    "28% below 52w high, 25% above 52w low",
-    "5-year return -32% — long capitulation",
-    "Analysts: 6 Hold / 6 Buy / 0 Sell, avg target +32%"
+    "FCF yield 11.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 9.8 vs sector median 22.9",
+    "29% below 52w high, 23% above 52w low",
+    "5-year return -35% — long capitulation",
+    "Analysts: 6 Hold / 6 Buy / 0 Sell, avg target +34%"
    ],
    "risk": []
   },
-  "scan_rank": 75,
-  "scanned": "2026-12-01",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 72,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "STNE": {
   "ticker": "STNE",
@@ -4382,34 +4497,34 @@
   "added": "2026-10-20",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Scorpio Tankers Inc.",
   "sector": "Transportation",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.2,
+   "score": 58.7,
    "tier": "C",
    "checks": 4,
    "timing": "Mid-range",
-   "fcf": 15.1,
-   "shy": 2.2,
+   "fcf": 15.2,
+   "shy": 2.7,
    "pe": 5.1,
-   "dd": -15.2,
-   "up": 35.1,
+   "dd": -16.0,
+   "up": 35.3,
    "nd": -2.0,
    "why": [
-    "FCF yield 15.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 5.1 vs sector median 17.2",
+    "FCF yield 15.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 5.1 vs sector median 16.9",
     "Analysts: 1 Hold / 11 Buy / 0 Sell, avg target +35%"
    ],
    "risk": []
   },
-  "scan_rank": 107,
-  "scanned": "2026-12-01",
+  "scan_rank": 98,
+  "scanned": "2026-12-08",
   "hold": false,
   "dropped": "2026-11-10",
   "readded": "2026-11-17",
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "T": {
   "ticker": "T",
@@ -4427,27 +4542,27 @@
   "name": "AT&T Inc",
   "sector": "Communications",
   "thesis": {
-   "score": 49.7,
+   "score": 50.1,
    "tier": "C",
    "checks": 3,
    "timing": "Turning up",
    "fcf": 11.6,
-   "shy": 6.7,
+   "shy": 6.8,
    "pe": 9.6,
-   "dd": -21.5,
-   "up": 18.2,
+   "dd": -21.9,
+   "up": 18.8,
    "nd": 3.5,
    "why": [
     "FCF yield 11.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.7%/yr to holders (dividend 4.8% + buyback 1.9%)",
+    "Returns 6.8%/yr to holders (dividend 4.8% + buyback 1.9%)",
     "22% below 52w high, 16% above 52w low"
    ],
    "risk": [
     "Leverage: net debt/EBITDA 3.5x (author's CMCSA trigger was 2.9x)"
    ]
   },
-  "scan_rank": 237,
-  "scanned": "2026-12-01",
+  "scan_rank": 228,
+  "scanned": "2026-12-08",
   "pinned": true
  },
  "TALO": {
@@ -4455,60 +4570,59 @@
   "added": "2026-11-10",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "Talos Energy, Inc.",
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.5,
+   "score": 61.5,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 17.9,
+   "fcf": 19.0,
    "shy": 6.4,
-   "pe": 9.9,
-   "dd": -17.3,
-   "up": 36.5,
+   "pe": 9.3,
+   "dd": -22.3,
+   "up": 45.4,
    "nd": 0.8,
    "why": [
-    "FCF yield 17.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 19.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 6.4%/yr to holders (dividend 0.0% + buyback 6.4%)",
-    "EV/EBITDA 2.7 vs sector median 5.1",
-    "Analysts: 4 Hold / 8 Buy / 0 Sell, avg target +36%",
-    "Beat EPS by 38% yet stock moved -5.2% — capitulation signature"
+    "EV/EBITDA 2.5 vs sector median 5.0",
+    "22% below 52w high, 41% above 52w low",
+    "Analysts: 4 Hold / 8 Buy / 0 Sell, avg target +45%"
    ],
    "risk": []
   },
-  "scan_rank": 84,
-  "scanned": "2026-12-01",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 68,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "TAP": {
   "ticker": "TAP",
   "added": "2026-10-13",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Molson Coors Beverage Company",
   "sector": "Consumer Non-Durables",
   "exchange": "NYSE",
   "thesis": {
-   "score": 62.9,
+   "score": 62.6,
    "tier": "C",
    "checks": 4,
-   "timing": "Turning up",
-   "fcf": 16.0,
+   "timing": "Near lows",
+   "fcf": 16.1,
    "shy": 11.3,
    "pe": 8.8,
    "dd": -28.5,
-   "up": 6.9,
+   "up": 6.5,
    "nd": 2.8,
    "why": [
-    "FCF yield 16.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 11.3%/yr to holders (dividend 4.9% + buyback 6.4%)",
-    "Fwd P/E 8.8 vs sector median 16.9",
-    "28% below 52w high, 10% above 52w low",
+    "FCF yield 16.1% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 11.3%/yr to holders (dividend 4.8% + buyback 6.4%)",
+    "Fwd P/E 8.8 vs sector median 16.4",
+    "29% below 52w high, 10% above 52w low",
     "Beat EPS by 1% yet stock moved -6.5% — capitulation signature"
    ],
    "risk": [
@@ -4516,78 +4630,76 @@
     "Revenue shrinking -1.6% y/y — value-trap risk"
    ]
   },
-  "scan_rank": 47,
-  "scanned": "2026-12-01",
+  "scan_rank": 56,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "TDC": {
   "ticker": "TDC",
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 0,
   "name": "Teradata Corporation",
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.8,
+   "score": 60.2,
    "tier": "B",
    "checks": 5,
    "timing": "Mid-range",
-   "fcf": 22.2,
+   "fcf": 22.7,
    "shy": 2.7,
-   "pe": 12.5,
-   "dd": -13.7,
-   "up": -1.9,
+   "pe": 12.2,
+   "dd": -15.6,
+   "up": 1.3,
    "nd": -1.5,
    "why": [
-    "FCF yield 22.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 12.5 vs sector median 21.7",
+    "FCF yield 22.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 12.2 vs sector median 22.1",
     "Beat EPS by 21% yet stock moved -8.1% — capitulation signature"
    ],
    "risk": []
   },
-  "scan_rank": 77,
-  "scanned": "2026-12-01",
-  "hold": false,
-  "missed_on": "2026-12-01"
+  "scan_rank": 80,
+  "scanned": "2026-12-08",
+  "hold": false
  },
  "TIMB": {
   "ticker": "TIMB",
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 0,
   "name": "TIM S.A. Sponsored ADR",
   "sector": "Communications",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.6,
+   "score": 62.0,
    "tier": "B",
-   "checks": 5,
+   "checks": 6,
    "timing": "Turning up",
-   "fcf": 18.0,
-   "shy": 7.2,
-   "pe": 12.5,
-   "dd": -28.7,
-   "up": 5.4,
+   "fcf": 19.4,
+   "shy": 7.6,
+   "pe": 11.9,
+   "dd": -32.0,
+   "up": 10.8,
    "nd": 0.8,
    "why": [
-    "FCF yield 18.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 7.2%/yr to holders (dividend 5.9% + buyback 1.3%)",
-    "EV/EBITDA 4.3 vs sector median 6.9",
-    "29% below 52w high, 26% above 52w low",
+    "FCF yield 19.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 7.6%/yr to holders (dividend 6.3% + buyback 1.3%)",
+    "EV/EBITDA 4.1 vs sector median 7.1",
+    "32% below 52w high, 20% above 52w low",
     "Short interest -24% over ~6 weeks — shorts leaving"
    ],
    "risk": [
     "Missed EPS last quarter (-19%)"
    ]
   },
-  "scan_rank": 80,
-  "scanned": "2026-12-01",
-  "hold": true,
-  "missed_on": "2026-12-01"
+  "scan_rank": 64,
+  "scanned": "2026-12-08",
+  "hold": true
  },
  "TKC": {
   "ticker": "TKC",
@@ -4599,29 +4711,29 @@
   "sector": "Communications",
   "exchange": "NYSE",
   "thesis": {
-   "score": 63.1,
+   "score": 65.1,
    "tier": "C",
    "checks": 4,
-   "timing": "Near lows",
-   "fcf": 43.5,
-   "shy": 3.6,
-   "pe": 8.2,
-   "dd": -38.0,
-   "up": 73.1,
+   "timing": "Still falling",
+   "fcf": 45.6,
+   "shy": 3.8,
+   "pe": 7.6,
+   "dd": -43.9,
+   "up": 80.4,
    "nd": 0.8,
    "why": [
-    "FCF yield 43.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 8.2 vs sector median 10.8",
-    "38% below 52w high, 3% above 52w low",
-    "Analysts: 0 Hold / 7 Buy / 0 Sell, avg target +73%"
+    "FCF yield 45.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 7.6 vs sector median 11.0",
+    "44% below 52w high, 1% above 52w low",
+    "Analysts: 1 Hold / 6 Buy / 0 Sell, avg target +80%"
    ],
    "risk": [
     "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)",
     "Short interest rising 26%"
    ]
   },
-  "scan_rank": 45,
-  "scanned": "2026-12-01",
+  "scan_rank": 38,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-10-27",
   "dropped": "2026-10-27"
@@ -4636,64 +4748,63 @@
   "sector": "Communications",
   "exchange": "NYSE",
   "thesis": {
-   "score": 65.4,
+   "score": 65.5,
    "tier": "B",
    "checks": 5,
    "timing": "Near lows",
-   "fcf": 21.2,
+   "fcf": 20.8,
    "shy": 8.8,
-   "pe": 10.2,
-   "dd": -51.9,
-   "up": 45.9,
+   "pe": 10.1,
+   "dd": -52.2,
+   "up": 46.0,
    "nd": 0.6,
    "why": [
-    "FCF yield 21.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 20.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 8.8%/yr to holders (dividend 8.8% + buyback 0.0%)",
-    "EV/EBITDA 3.3 vs sector median 6.9",
-    "52% below 52w high, 12% above 52w low",
-    "5-year return -60% — long capitulation"
+    "EV/EBITDA 3.4 vs sector median 7.1",
+    "52% below 52w high, 11% above 52w low",
+    "5-year return -61% — long capitulation"
    ],
    "risk": [
     "Revenue shrinking -3.3% y/y — value-trap risk",
     "Missed EPS last quarter (-35%)"
    ]
   },
-  "scan_rank": 26,
-  "scanned": "2026-12-01",
+  "scan_rank": 32,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "TNK": {
   "ticker": "TNK",
   "added": "2026-11-17",
   "source": "scan",
-  "status": "active",
-  "misses": 2,
+  "status": "dropped",
+  "misses": 3,
   "name": "Teekay Tankers Ltd",
   "sector": "Transportation",
   "exchange": "NYSE",
   "thesis": {
-   "score": 59.6,
-   "tier": "B",
-   "checks": 5,
+   "score": 55.2,
+   "tier": "C",
+   "checks": 4,
    "timing": "Mid-range",
-   "fcf": 18.3,
+   "fcf": 17.5,
    "shy": 1.1,
-   "pe": 3.3,
-   "dd": -19.9,
-   "up": 25.2,
+   "pe": 3.4,
+   "dd": -16.1,
+   "up": 19.5,
    "nd": -2.1,
    "why": [
-    "FCF yield 18.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 3.3 vs sector median 17.2",
-    "Analysts: 0 Hold / 6 Buy / 0 Sell, avg target +25%",
-    "Short interest -23% over ~6 weeks — shorts leaving"
+    "FCF yield 17.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 3.4 vs sector median 16.9"
    ],
    "risk": []
   },
-  "scan_rank": 79,
-  "scanned": "2026-12-01",
+  "scan_rank": 139,
+  "scanned": "2026-12-08",
   "hold": false,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08",
+  "dropped": "2026-12-08"
  },
  "TTD": {
   "ticker": "TTD",
@@ -4705,27 +4816,27 @@
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 65.0,
+   "score": 65.9,
    "tier": "B",
    "checks": 5,
    "timing": "Turning up",
-   "fcf": 12.5,
+   "fcf": 12.8,
    "shy": 4.3,
-   "pe": 27.8,
-   "dd": -64.4,
-   "up": 2.0,
+   "pe": 26.9,
+   "dd": -65.3,
+   "up": 4.9,
    "nd": -1.6,
    "why": [
-    "FCF yield 12.5% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 12.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 4.3%/yr to holders (dividend 0.0% + buyback 4.3%)",
-    "EV/EBITDA 8.5 vs sector median 18.8",
-    "64% below 52w high, 26% above 52w low",
-    "5-year return -86% — long capitulation"
+    "EV/EBITDA 8.2 vs sector median 19.1",
+    "65% below 52w high, 22% above 52w low",
+    "5-year return -85% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 28,
-  "scanned": "2026-12-01",
+  "scan_rank": 26,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "UDMY": {
@@ -4748,34 +4859,34 @@
   "added": "2026-10-13",
   "source": "scan",
   "status": "active",
-  "misses": 7,
+  "misses": 8,
   "name": "UFP Industries, Inc.",
   "sector": "Non-Energy Minerals",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 49.2,
+   "score": 48.0,
    "tier": "C",
    "checks": 3,
-   "timing": "Near lows",
-   "fcf": 4.5,
+   "timing": "Turning up",
+   "fcf": 4.4,
    "shy": 8.6,
-   "pe": 19.2,
-   "dd": -32.9,
-   "up": 18.2,
+   "pe": 19.4,
+   "dd": -32.1,
+   "up": 16.7,
    "nd": -0.7,
    "why": [
-    "Returns 8.6%/yr to holders (dividend 1.8% + buyback 6.8%)",
-    "33% below 52w high, 7% above 52w low"
+    "Returns 8.6%/yr to holders (dividend 1.7% + buyback 6.8%)",
+    "32% below 52w high, 9% above 52w low"
    ],
    "risk": [
     "Revenue shrinking -0.7% y/y — value-trap risk",
     "Missed EPS last quarter (-17%)"
    ]
   },
-  "scan_rank": null,
-  "scanned": "2026-11-17",
+  "scan_rank": 280,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "UGP": {
   "ticker": "UGP",
@@ -4787,27 +4898,27 @@
   "sector": "Retail Trade",
   "exchange": "NYSE",
   "thesis": {
-   "score": 60.8,
-   "tier": "B",
-   "checks": 5,
+   "score": 62.9,
+   "tier": "A",
+   "checks": 7,
    "timing": "Mid-range",
-   "fcf": 11.8,
+   "fcf": 12.7,
    "shy": 5.5,
-   "pe": 6.5,
-   "dd": -29.8,
-   "up": 20.8,
+   "pe": 6.0,
+   "dd": -34.8,
+   "up": 30.0,
    "nd": 1.1,
    "why": [
-    "FCF yield 11.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 12.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 5.5%/yr to holders (dividend 5.5% + buyback 0.0%)",
-    "Fwd P/E 6.5 vs sector median 17.4",
-    "30% below 52w high, 61% above 52w low",
-    "Analysts: 6 Hold / 6 Buy / 1 Sell, avg target +21%"
+    "Fwd P/E 6.0 vs sector median 17.2",
+    "35% below 52w high, 50% above 52w low",
+    "Analysts: 6 Hold / 6 Buy / 1 Sell, avg target +30%"
    ],
    "risk": []
   },
-  "scan_rank": 66,
-  "scanned": "2026-12-01",
+  "scan_rank": 53,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "VALE": {
@@ -4820,30 +4931,30 @@
   "sector": "Non-Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 62.1,
+   "score": 62.0,
    "tier": "A",
    "checks": 7,
    "timing": "Near lows",
-   "fcf": 9.2,
-   "shy": 9.1,
+   "fcf": 9.3,
+   "shy": 9.2,
    "pe": 7.0,
-   "dd": -42.4,
-   "up": 41.5,
+   "dd": -43.0,
+   "up": 36.5,
    "nd": 1.0,
    "why": [
-    "FCF yield 9.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 9.1%/yr to holders (dividend 9.1% + buyback 0.0%)",
-    "Fwd P/E 7.0 vs sector median 12.8",
-    "42% below 52w high, 12% above 52w low",
-    "Analysts: 13 Hold / 10 Buy / 1 Sell, avg target +41%"
+    "FCF yield 9.3% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.2%/yr to holders (dividend 9.2% + buyback 0.0%)",
+    "Fwd P/E 7.0 vs sector median 13.2",
+    "43% below 52w high, 10% above 52w low",
+    "Analysts: 12 Hold / 12 Buy / 1 Sell, avg target +37%"
    ],
    "risk": [
     "Dividend barely covered by FCF (1.0x)",
     "Missed EPS last quarter (-25%)"
    ]
   },
-  "scan_rank": 53,
-  "scanned": "2026-12-01",
+  "scan_rank": 63,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "VIV": {
@@ -4856,26 +4967,26 @@
   "sector": "Communications",
   "exchange": "NYSE",
   "thesis": {
-   "score": 52.1,
+   "score": 53.9,
    "tier": "C",
    "checks": 4,
    "timing": "Turning up",
-   "fcf": 10.2,
-   "shy": 5.1,
-   "pe": 14.4,
-   "dd": -26.7,
-   "up": 6.5,
+   "fcf": 10.7,
+   "shy": 5.3,
+   "pe": 13.9,
+   "dd": -28.9,
+   "up": 10.7,
    "nd": 0.5,
    "why": [
-    "FCF yield 10.2% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 5.1%/yr to holders (dividend 3.4% + buyback 1.8%)",
-    "EV/EBITDA 4.6 vs sector median 6.9",
-    "27% below 52w high, 18% above 52w low"
+    "FCF yield 10.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 5.3%/yr to holders (dividend 3.5% + buyback 1.8%)",
+    "EV/EBITDA 4.5 vs sector median 7.1",
+    "29% below 52w high, 15% above 52w low"
    ],
    "risk": []
   },
-  "scan_rank": 179,
-  "scanned": "2026-12-01",
+  "scan_rank": 157,
+  "scanned": "2026-12-08",
   "hold": false,
   "missed_on": "2026-11-03",
   "dropped": "2026-11-03"
@@ -4885,40 +4996,41 @@
   "added": "2026-11-24",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "Valero Energy Corporation",
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 61.0,
+   "score": 59.2,
    "tier": "B",
-   "checks": 6,
+   "checks": 5,
    "timing": "Mid-range",
-   "fcf": 15.9,
+   "fcf": 15.4,
    "shy": 6.4,
-   "pe": 5.7,
-   "dd": -26.4,
-   "up": 24.6,
+   "pe": 6.0,
+   "dd": -24.0,
+   "up": 18.5,
    "nd": 0.1,
    "why": [
-    "FCF yield 15.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.4%/yr to holders (dividend 1.4% + buyback 5.1%)",
-    "Fwd P/E 5.7 vs sector median 7.7",
-    "26% below 52w high, 112% above 52w low",
-    "Analysts: 10 Hold / 7 Buy / 2 Sell, avg target +25%"
+    "FCF yield 15.4% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 6.4%/yr to holders (dividend 1.3% + buyback 5.1%)",
+    "Fwd P/E 6.0 vs sector median 7.6",
+    "24% below 52w high, 119% above 52w low",
+    "Short interest -20% over ~6 weeks — shorts leaving"
    ],
    "risk": []
   },
-  "scan_rank": 64,
-  "scanned": "2026-12-01",
-  "hold": false
+  "scan_rank": 90,
+  "scanned": "2026-12-08",
+  "hold": false,
+  "missed_on": "2026-12-08"
  },
  "VSNT": {
   "ticker": "VSNT",
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 1,
+  "misses": 2,
   "name": "Versant Media Group, Inc.",
   "sector": "Consumer Services",
   "exchange": "NASDAQ",
@@ -4929,13 +5041,13 @@
    "timing": "Turning up",
    "fcf": 33.6,
    "shy": 3.4,
-   "pe": 8.5,
+   "pe": 8.7,
    "dd": -39.3,
-   "up": 21.1,
+   "up": 21.0,
    "nd": 0.8,
    "why": [
     "FCF yield 33.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 8.5 vs sector median 18.7",
+    "Fwd P/E 8.7 vs sector median 19.5",
     "39% below 52w high, 32% above 52w low",
     "5-year return -35% — long capitulation",
     "Analysts: 6 Hold / 3 Buy / 0 Sell, avg target +21%"
@@ -4946,46 +5058,45 @@
     "Short interest rising 31%"
    ]
   },
-  "scan_rank": 48,
-  "scanned": "2026-12-01",
+  "scan_rank": 55,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "WIT": {
   "ticker": "WIT",
   "added": "2026-11-17",
   "source": "scan",
   "status": "active",
-  "misses": 2,
+  "misses": 3,
   "name": "Wipro Limited Sponsored ADR",
   "sector": "Technology Services",
   "exchange": "NYSE",
   "thesis": {
-   "score": 58.7,
-   "tier": "B",
-   "checks": 5,
+   "score": 55.3,
+   "tier": "C",
+   "checks": 4,
    "timing": "Mid-range",
    "fcf": 8.6,
    "shy": 3.5,
-   "pe": 15.8,
-   "dd": -28.8,
-   "up": -15.3,
+   "pe": 15.9,
+   "dd": -28.2,
+   "up": -16.1,
    "nd": -1.1,
    "why": [
     "FCF yield 8.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 15.8 vs sector median 21.7",
-    "29% below 52w high, 38% above 52w low",
-    "5-year return -49% — long capitulation",
-    "Short interest -27% over ~6 weeks — shorts leaving"
+    "Fwd P/E 15.9 vs sector median 22.1",
+    "28% below 52w high, 40% above 52w low",
+    "5-year return -48% — long capitulation"
    ],
    "risk": [
     "Missed EPS last quarter (-0%)"
    ]
   },
-  "scan_rank": 101,
-  "scanned": "2026-12-01",
+  "scan_rank": 136,
+  "scanned": "2026-12-08",
   "hold": true,
-  "missed_on": "2026-12-01"
+  "missed_on": "2026-12-08"
  },
  "XOP": {
   "ticker": "XOP",
@@ -5012,27 +5123,27 @@
   "sector": "Producer Manufacturing",
   "exchange": "NYSE",
   "thesis": {
-   "score": 67.4,
+   "score": 68.5,
    "tier": "A",
    "checks": 7,
    "timing": "Near lows",
-   "fcf": 8.6,
+   "fcf": 8.9,
    "shy": 9.6,
-   "pe": 12.8,
-   "dd": -30.6,
-   "up": 29.3,
+   "pe": 12.4,
+   "dd": -32.8,
+   "up": 33.5,
    "nd": 0.5,
    "why": [
-    "FCF yield 8.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 8.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 9.6%/yr to holders (dividend 0.0% + buyback 9.6%)",
-    "Fwd P/E 12.8 vs sector median 19.0",
-    "31% below 52w high, 7% above 52w low",
-    "5-year return -61% — long capitulation"
+    "Fwd P/E 12.4 vs sector median 18.8",
+    "33% below 52w high, 4% above 52w low",
+    "5-year return -58% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 15,
-  "scanned": "2026-12-01",
+  "scan_rank": 12,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "YPF": {
@@ -5045,27 +5156,27 @@
   "sector": "Energy Minerals",
   "exchange": "NYSE",
   "thesis": {
-   "score": 64.8,
+   "score": 64.9,
    "tier": "B",
    "checks": 6,
    "timing": "Still falling",
-   "fcf": 20.8,
+   "fcf": 21.0,
    "shy": 0.1,
-   "pe": 4.0,
-   "dd": -42.8,
-   "up": 92.8,
+   "pe": 3.8,
+   "dd": -43.8,
+   "up": 94.6,
    "nd": 0.9,
    "why": [
-    "FCF yield 20.8% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Fwd P/E 4.0 vs sector median 7.7",
-    "43% below 52w high, 8% above 52w low",
-    "Analysts: 3 Hold / 10 Buy / 0 Sell, avg target +93%",
+    "FCF yield 21.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Fwd P/E 3.8 vs sector median 7.6",
+    "44% below 52w high, 6% above 52w low",
+    "Analysts: 2 Hold / 11 Buy / 0 Sell, avg target +95%",
     "Insiders bought $404.4K on the open market (last 90d, 2 buyer(s))"
    ],
    "risk": []
   },
-  "scan_rank": 31,
-  "scanned": "2026-12-01",
+  "scan_rank": 40,
+  "scanned": "2026-12-08",
   "hold": false
  },
  "YUMC": {
@@ -5106,37 +5217,38 @@
   "added": "2026-09-29",
   "source": "scan",
   "status": "active",
-  "misses": 0,
+  "misses": 1,
   "name": "Zillow Group, Inc.",
   "sector": "Technology Services",
   "exchange": "NASDAQ",
   "thesis": {
-   "score": 60.4,
+   "score": 59.4,
    "tier": "B",
-   "checks": 6,
+   "checks": 5,
    "timing": "Near lows",
-   "fcf": 4.7,
+   "fcf": 4.6,
    "shy": 14.9,
-   "pe": 15.5,
-   "dd": -60.5,
-   "up": 27.2,
+   "pe": 15.8,
+   "dd": -59.6,
+   "up": 23.5,
    "nd": -1.1,
    "why": [
     "Returns 14.9%/yr to holders (dividend 0.0% + buyback 14.9%)",
-    "Fwd P/E 15.5 vs sector median 21.7",
-    "61% below 52w high, 8% above 52w low",
-    "5-year return -45% — long capitulation",
-    "Analysts: 17 Hold / 10 Buy / 0 Sell, avg target +27%"
+    "Fwd P/E 15.8 vs sector median 22.1",
+    "60% below 52w high, 11% above 52w low",
+    "5-year return -51% — long capitulation",
+    "Analysts: 16 Hold / 10 Buy / 1 Sell, avg target +23%"
    ],
    "risk": [
     "Missed EPS last quarter (-7%)"
    ]
   },
-  "scan_rank": 71,
-  "scanned": "2026-12-01",
+  "scan_rank": 89,
+  "scanned": "2026-12-08",
   "hold": true,
   "dropped": "2026-11-24",
-  "readded": "2026-12-01"
+  "readded": "2026-12-01",
+  "missed_on": "2026-12-08"
  },
  "ZIM": {
   "ticker": "ZIM",
@@ -5148,21 +5260,21 @@
   "sector": "Transportation",
   "exchange": "NYSE",
   "thesis": {
-   "score": 67.3,
+   "score": 67.4,
    "tier": "B",
    "checks": 6,
    "timing": "Mid-range",
-   "fcf": 49.6,
-   "shy": 6.7,
-   "pe": 2.4,
-   "dd": -5.0,
-   "up": 4.6,
+   "fcf": 46.0,
+   "shy": 9.2,
+   "pe": 2.6,
+   "dd": -0.1,
+   "up": -2.9,
    "nd": 1.1,
    "why": [
-    "FCF yield 49.6% vs 10Y Treasury 4.3% and S&P ~4–5%",
-    "Returns 6.7%/yr to holders (dividend 6.7% + buyback 0.0%)",
-    "Fwd P/E 2.4 vs sector median 17.2",
-    "5-year return -48% — long capitulation",
+    "FCF yield 46.0% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "Returns 9.2%/yr to holders (dividend 9.2% + buyback 0.0%)",
+    "Fwd P/E 2.6 vs sector median 16.9",
+    "5-year return -44% — long capitulation",
     "Short interest -19% over ~6 weeks — shorts leaving"
    ],
    "risk": [
@@ -5170,8 +5282,8 @@
     "FCF yield looks too high — check for one-offs (the author's 'P/E illusion' warning)"
    ]
   },
-  "scan_rank": 17,
-  "scanned": "2026-12-01",
+  "scan_rank": 18,
+  "scanned": "2026-12-08",
   "hold": true
  },
  "ZTS": {
@@ -5184,27 +5296,27 @@
   "sector": "Health Technology",
   "exchange": "NYSE",
   "thesis": {
-   "score": 68.4,
+   "score": 66.3,
    "tier": "A",
    "checks": 7,
    "timing": "Turning up",
-   "fcf": 6.9,
+   "fcf": 6.7,
    "shy": 7.9,
-   "pe": 12.9,
-   "dd": -38.6,
-   "up": 8.8,
+   "pe": 13.2,
+   "dd": -37.1,
+   "up": 6.3,
    "nd": 1.9,
    "why": [
-    "FCF yield 6.9% vs 10Y Treasury 4.3% and S&P ~4–5%",
+    "FCF yield 6.7% vs 10Y Treasury 4.3% and S&P ~4–5%",
     "Returns 7.9%/yr to holders (dividend 2.6% + buyback 5.3%)",
-    "Fwd P/E 12.9 vs sector median 22.0",
-    "39% below 52w high, 18% above 52w low",
+    "Fwd P/E 13.2 vs sector median 22.2",
+    "37% below 52w high, 21% above 52w low",
     "5-year return -63% — long capitulation"
    ],
    "risk": []
   },
-  "scan_rank": 13,
-  "scanned": "2026-12-01",
+  "scan_rank": 24,
+  "scanned": "2026-12-08",
   "hold": false
  }
 }
