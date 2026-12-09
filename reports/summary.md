@@ -1,10 +1,6 @@
 Breakout monitor · close of 2026-12-08 · engine v10
 
-4 new signals:
-▲ TRIGGERED (strong) RNG $77.93: closed 2.2% above the 50-day average ($76.25), volume 0.9x its average; stop $69.85, target $91.14 · quality 99, readiness 94
-▲ TRIGGERED (strong) SBLK $28.74: closed 1.8% above the 50-day average ($28.24), volume 0.9x its average; stop $26.84, target $31.85 · quality 84, readiness 87
-✓ TARGET CMCSA $27.31: reached its target: +14.4% from the 2026-11-02 trigger at $23.87 in 25 sessions (target $26.59) · readiness 83
-● RUNNING ZG $30.75: move confirmed: 8 sessions after the trigger, 1.4% above the $30.33 level (+0.3% from the entry), 50-day average falling 0.2%/2wk · readiness 90
+No new session since the last run.
 
 Nearest the trigger: IT -2.9% vs $196.91 (readiness 94), RNG +2.2% vs $76.25 (readiness 94), BP -3.1% vs $46.07 (readiness 93), TAP -0.8% vs $39.48 (readiness 93), MAT -3.6% vs $15.33 (readiness 89), STNG -1.1% vs $83.26 (readiness 89), HRB +8.7% vs $47.28 (readiness 88), SBLK +1.8% vs $28.24 (readiness 87)
 Highest readiness: CHRD 96 (basing), LYB 96 (failed), OTEX 96 (basing), SONY 96 (above), ADBE 95 (failed), INFY 95 (above), LEA 95 (failed), MPC 95 (basing)
@@ -19,5 +15,6 @@ Trigger quality: AUC 0.539 on the held-out year's 2322 triggers; the 488 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–28); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 57: 9 hit target, 18 stopped out, 1 timed out, 29 open; closed ones averaged +0.2%.
 Prices: 118 update, 1 missing
+No new session since 2026-12-08; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
