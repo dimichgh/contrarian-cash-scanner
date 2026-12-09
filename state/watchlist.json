@@ -4067,7 +4067,7 @@
   },
   "scan_rank": 172,
   "scanned": "2026-12-08",
-  "hold": false
+  "hold": true
  },
  "RSI": {
   "ticker": "RSI",
@@ -4136,7 +4136,7 @@
   },
   "scan_rank": 58,
   "scanned": "2026-12-08",
-  "hold": false
+  "hold": true
  },
  "SBSW": {
   "ticker": "SBSW",
