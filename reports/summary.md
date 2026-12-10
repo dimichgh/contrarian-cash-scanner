@@ -1,7 +1,6 @@
 Breakout monitor · close of 2026-12-09 · engine v10
 
-1 new signal:
-▲ TRIGGERED (strong) JD $26.54: closed 0.2% above the 50-day average ($26.49), volume 0.7x its average; stop $24.67, target $29.60 · quality 82, readiness 78
+No new session since the last run.
 
 Nearest the trigger: TAP -3.5% vs $39.53 (readiness 95), LULU -2.5% vs $102.21 (readiness 94), BP -2.7% vs $46.09 (readiness 93), STNG -0.5% vs $83.25 (readiness 89), HRB +9.9% vs $47.28 (readiness 88), TLK -3.4% vs $11.68 (readiness 83), JD +0.2% vs $26.49 (readiness 78), GTX -1.5% vs $22.53 (readiness 66)
 Highest readiness: ADBE 97 (failed), LYB 96 (failed), OTEX 96 (basing), SONY 96 (above), CHRD 95 (basing), INFY 95 (above), IT 95 (basing), MPC 95 (basing)
@@ -16,5 +15,6 @@ Trigger quality: AUC 0.539 on the held-out year's 2322 triggers; the 488 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–28); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 58: 9 hit target, 18 stopped out, 1 timed out, 30 open; closed ones averaged +0.2%.
 Prices: 118 update, 1 missing
+No new session since 2026-12-09; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
