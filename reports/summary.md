@@ -1,11 +1,6 @@
 Breakout monitor · close of 2026-12-10 · engine v10
 
-5 new signals:
-◆ SETUP BLKB $50.60: 1.6% under the trigger level $51.41 (50-day average), lows held 120 sessions; if it triggers there: stop $47.40, target $57.99 · readiness 98
-◆ SETUP PEP $134.17: 1.7% under the trigger level $136.48 (50-day average), lows held 45 sessions; if it triggers there: stop $129.38, target $148.22 · readiness 98
-◆ SETUP SONY $25.34: 2.1% under the trigger level $25.89 (50-day average), lows held 117 sessions; if it triggers there: stop $24.47, target $28.22 · readiness 98
-◆ SETUP TDC $33.19: 1.1% under the trigger level $33.56 (50-day average), lows held 120 sessions; if it triggers there: stop $30.91, target $37.92 · readiness 96
-✕ FAILED GAP $19.87: breakout failed: stopped out at $19.87 (-12.2%) on 2026-12-10; now 10.1% under the $22.10 level · readiness 94
+No new session since the last run.
 
 Nearest the trigger: BLKB -1.6% vs $51.41 (readiness 98), PEP -1.7% vs $136.48 (readiness 98), SONY -2.1% vs $25.89 (readiness 98), HRB +5.2% vs $47.28 (readiness 96), STNG -2.9% vs $83.19 (readiness 96), TDC -1.1% vs $33.56 (readiness 96)
 Highest readiness: ADBE 98 (failed), BLKB 98 (setup), BP 98 (basing), CHRD 98 (basing), DINO 98 (basing), INFY 98 (above), IT 98 (basing), LEA 98 (failed)
@@ -20,5 +15,6 @@ Trigger quality: AUC 0.539 on the held-out year's 2322 triggers; the 488 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–28); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 58: 9 hit target, 19 stopped out, 1 timed out, 29 open; closed ones averaged -0.2%.
 Prices: 118 update, 1 missing
+No new session since 2026-12-10; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
