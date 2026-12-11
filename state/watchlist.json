@@ -330,7 +330,7 @@
   },
   "scan_rank": 121,
   "scanned": "2026-12-08",
-  "hold": true,
+  "hold": false,
   "missed_on": "2026-12-08"
  },
  "AOS": {
@@ -2105,7 +2105,7 @@
   },
   "scan_rank": 43,
   "scanned": "2026-12-08",
-  "hold": true
+  "hold": false
  },
  "GEN": {
   "ticker": "GEN",
