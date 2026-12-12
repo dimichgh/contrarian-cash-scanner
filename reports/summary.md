@@ -1,10 +1,6 @@
 Breakout monitor · close of 2026-12-11 · engine v10
 
-4 new signals:
-▲ TRIGGERED (strong) GMED $78.14: closed 3.3% above the 50-day average ($75.68), volume 1.4x its average; stop $69.41, target $92.42 · quality 88, readiness 93
-● RUNNING HRB $48.62: move confirmed: 5 sessions after the trigger, 2.8% above the $47.28 level (-0.9% from the entry), 50-day average rising 2.6%/2wk · readiness 96
-✕ FAILED RNG $67.86: breakout failed: stopped out at $67.86 (-12.9%) on 2026-12-11; now 11.0% under the $76.25 level · readiness 98
-✕ FAILED SFD $18.09: breakout failed: stopped out at $18.09 (-8.3%) on 2026-12-11; now 7.4% under the $19.54 level · readiness 98
+No new session since the last run.
 
 Nearest the trigger: PEP -2.0% vs $136.65 (readiness 98), SONY -2.1% vs $25.93 (readiness 98), GMED +3.3% vs $75.68 (readiness 93), GTX -1.7% vs $22.35 (readiness 87), JD +2.9% vs $26.49 (readiness 87)
 Highest readiness: ADBE 98 (failed), BLKB 98 (basing), BP 98 (basing), CHRD 98 (basing), CTSH 98 (retest), DINO 98 (basing), INFY 98 (above), IT 98 (basing)
@@ -19,5 +15,6 @@ Trigger quality: AUC 0.539 on the held-out year's 2322 triggers; the 488 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–28); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 59: 9 hit target, 21 stopped out, 1 timed out, 28 open; closed ones averaged -0.9%.
 Prices: 118 update, 1 missing
+No new session since 2026-12-11; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
