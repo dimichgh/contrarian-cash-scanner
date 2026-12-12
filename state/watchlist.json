@@ -2248,7 +2248,7 @@
   },
   "scan_rank": 79,
   "scanned": "2026-12-08",
-  "hold": false,
+  "hold": true,
   "missed_on": "2026-12-08"
  },
  "GNTX": {
@@ -4067,7 +4067,7 @@
   },
   "scan_rank": 172,
   "scanned": "2026-12-08",
-  "hold": true
+  "hold": false
  },
  "RSI": {
   "ticker": "RSI",
@@ -4206,7 +4206,7 @@
   },
   "scan_rank": 60,
   "scanned": "2026-12-08",
-  "hold": true
+  "hold": false
  },
  "SIG": {
   "ticker": "SIG",
