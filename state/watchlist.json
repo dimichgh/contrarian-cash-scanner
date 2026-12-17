@@ -2505,7 +2505,7 @@
   },
   "scan_rank": 37,
   "scanned": "2026-12-15",
-  "hold": true
+  "hold": false
  },
  "GSK": {
   "ticker": "GSK",
