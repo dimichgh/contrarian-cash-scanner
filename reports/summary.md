@@ -1,7 +1,6 @@
 Breakout monitor · close of 2026-12-16 · engine v11
 
-1 new signal:
-✕ FAILED GNTX $19.13: breakout failed: stopped out at $19.16 (-6.5%) on 2026-12-15; now 6.5% under the $20.46 level · readiness 95
+No new session since the last run.
 
 Nearest the trigger: PEP -0.9% vs $137.35 (readiness 98), TLK -2.0% vs $11.54 (readiness 96), GMED +3.6% vs $75.68 (readiness 95), GTX -3.7% vs $22.04 (readiness 92)
 Highest readiness: DLB 99 (basing), LYB 99 (falling), MPC 99 (basing), TAP 99 (basing), ADBE 98 (failed), APA 98 (failed), BLKB 98 (basing), BP 98 (basing)
@@ -16,5 +15,6 @@ Trigger quality: AUC 0.537 on the held-out year's 2410 triggers; the 552 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 59: 9 hit target, 26 stopped out, 1 timed out, 23 open; closed ones averaged -1.9%.
 Prices: 121 update, 1 missing
+No new session since 2026-12-16; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
