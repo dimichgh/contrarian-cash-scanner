@@ -4492,7 +4492,7 @@
   },
   "scan_rank": 34,
   "scanned": "2026-12-15",
-  "hold": false
+  "hold": true
  },
  "SBSW": {
   "ticker": "SBSW",
@@ -5166,7 +5166,7 @@
   },
   "scan_rank": 14,
   "scanned": "2026-12-15",
-  "hold": false
+  "hold": true
  },
  "TNK": {
   "ticker": "TNK",
