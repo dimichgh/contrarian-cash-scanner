@@ -1,9 +1,6 @@
 Breakout monitor · close of 2026-12-18 · engine v11
 
-3 new signals:
-▲ TRIGGERED (strong) SBLK $27.79: closed 0.1% above the 50-day average ($27.76), volume 0.8x its average; stop $25.91, target $30.87 · quality 73, readiness 83
-△ TRIGGERED (weak: quality under the learned bar) TLK $11.65: closed 1.5% above the 50-day average ($11.48), volume 1.1x its average; stop $10.39, target $13.71 · quality 64, readiness 86
-● RUNNING GMED $78.20: move confirmed: 5 sessions after the trigger, 3.3% above the $75.68 level (+0.1% from the entry), 50-day average rising 0.5%/2wk · readiness 80
+No new session since the last run.
 
 Nearest the trigger: ZTS -0.4% vs $80.64 (readiness 93), SONY -2.3% vs $26.07 (readiness 89), GTX -2.5% vs $21.85 (readiness 87), TLK +1.5% vs $11.48 (readiness 86), TDC -2.1% vs $33.78 (readiness 84), SBLK +0.1% vs $27.76 (readiness 83), CIG -1.9% vs $1.98 (readiness 66)
 Highest readiness: DLB 96 (basing), BLKB 95 (basing), TAP 95 (basing), CTSH 94 (retest), INTU 94 (basing), LYB 94 (falling), MPC 93 (basing), UFPI 93 (failed)
@@ -17,6 +14,7 @@ Engine: readiness AUC 0.511 on the held-out year (expert prior alone 0.508); tri
 Trigger quality: AUC 0.537 on the held-out year's 2410 triggers; the 552 at quality 67+ hit target 36% of the time (avg +1.3%) vs 33% for all of them.
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 61: 9 hit target, 26 stopped out, 1 timed out, 25 open; closed ones averaged -1.9%.
-Prices: 22 update, 99 download, 1 missing
+Prices: 121 update, 1 missing
+No new session since 2026-12-18; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
