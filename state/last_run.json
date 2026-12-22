@@ -1,7 +1,7 @@
 {
  "rescan": "2026-12-22",
  "as_of": "2026-12-21",
- "run": "2026-12-22T02:42+00:00",
+ "run": "2026-12-22T06:46+00:00",
  "stages": {
   "BLKB": "BASING",
   "DXC": "SETUP",
@@ -170,17 +170,17 @@
  },
  "record": {
   "snapshots": {
-   "resolved": 1271,
-   "open": 4288,
-   "hit_rate": 0.453,
-   "hit_rate_ready80": 0.417,
-   "n_ready80": 187,
-   "auc": 0.447
+   "resolved": 952,
+   "open": 4607,
+   "hit_rate": 0.409,
+   "hit_rate_ready80": 0.349,
+   "n_ready80": 149,
+   "auc": 0.42
   },
   "triggers": {
-   "resolved": 10,
-   "hit_rate": 0.5,
-   "avg_ret": 5.11,
+   "resolved": 6,
+   "hit_rate": 0.667,
+   "avg_ret": 9.55,
    "strong": {
     "resolved": 1,
     "hit_rate": 0.0,

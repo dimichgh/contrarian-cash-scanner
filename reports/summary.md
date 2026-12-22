@@ -1,16 +1,6 @@
 Breakout monitor · close of 2026-12-21 · engine v12
 
-10 new signals:
-▲ TRIGGERED (strong) SONY $26.23: closed 0.4% above the 50-day average ($26.12), volume 1.3x its average; stop $24.74, target $28.68 · quality 96, readiness 81
-▲ TRIGGERED (strong) ZTS $81.68: closed 1.1% above the 50-day average ($80.78), volume 1.0x its average; stop $74.74, target $93.04 · quality 92, readiness 88
-△ TRIGGERED (weak: quality under the learned bar) GTX $22.80: closed 4.7% above the 50-day average ($21.78), volume 0.7x its average; stop $20.38, target $26.77 · quality 22, readiness 69
-△ TRIGGERED (weak: quality under the learned bar) CIG $1.97: closed 0.0% above the 50-day average ($1.97), volume 0.7x its average; stop $1.73, target $2.37 · quality 19, readiness 30
-◆ SETUP INFY $12.13: 2.3% under the trigger level $12.41 (50-day average), lows held 120 sessions; if it triggers there: stop $11.34, target $14.16 · readiness 92
-◆ SETUP AA $36.56: 3.8% under the trigger level $38.00 (50-day average), lows held 20 sessions; if it triggers there: stop $34.47, target $43.81 · readiness 70
-◆ SETUP CSTM $21.48: 3.9% under the trigger level $22.34 (50-day average), lows held 20 sessions; if it triggers there: stop $20.33, target $25.62 · readiness 54
-✓ TARGET ZIM $33.12: reached its target: +11.6% from the 2026-11-17 trigger at $29.69 in 23 sessions (target $32.90) · readiness 73
-✓ TARGET VSNT $39.33: reached its target: +12.1% from the 2026-11-09 trigger at $35.09 in 29 sessions (target $39.07) · readiness 69
-● RUNNING F $12.50: move confirmed: 10 sessions after the trigger, 3.8% above the $12.04 level (+3.2% from the entry), 50-day average falling 0.9%/2wk · readiness 64
+No new session since the last run.
 
 Nearest the trigger: INFY -2.3% vs $12.41 (readiness 92), ZTS +1.1% vs $80.78 (readiness 88), PEP -0.9% vs $138.04 (readiness 87), SONY +0.4% vs $26.12 (readiness 81), TLK +1.0% vs $11.48 (readiness 78), SBLK +1.1% vs $27.76 (readiness 74), AA -3.8% vs $38.00 (readiness 70), GTX +4.7% vs $21.78 (readiness 69)
 Highest readiness: DLB 96 (basing), INTU 96 (basing), NVO 94 (retest), TAP 94 (basing), CTSH 93 (retest), INFY 92 (setup), LYB 90 (falling), LULU 88 (falling)
@@ -19,15 +9,12 @@ Open trades: CIG +0.0% in 0d (quality 19 weak, S&P +0.0%, best +0.0%; stop $1.73
 Closed this week: UFPI stopped out -7.1% on Dec 14, OSK stopped out -7.0% on Dec 14, VSNT hit target +12.1% on Dec 21, LOGI stopped out -9.9% on Dec 14, ZIM hit target +11.6% on Dec 21, CX stopped out -9.4% on Dec 14, GNTX stopped out -6.5% on Dec 15, SBLK stopped out -9.1% on Dec 14
 
 Watchlist: 119 names · triggered 6 · setup 5 · target 11 · running 16 · retest 8 · basing 27 · failed 17 · falling 29
-Added: INFY, NVO, PEGA
-Dropped: BLKB, OSK, UFPI, VLO
 No price data: UDMY
 Engine: readiness AUC 0.533 on the held-out year (expert prior alone 0.498); trigger: close above the 50-day average, after 5+ of the prior 20 sessions below it; strong when trigger quality is 67+ — 31% reached their target before their stop vs 30% for any day (10349 past triggers)
 Trigger quality: AUC 0.545 on the held-out year's 2394 triggers; the 568 at quality 67+ hit target 36% of the time (avg +1.2%) vs 33% for all of them.
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 65: 11 hit target, 26 stopped out, 1 timed out, 27 open; closed ones averaged -1.1%.
-Prices: 217 update, 115 download, 1 missing
-Engine re-fit: v11 → v12 (new weights)
-Backtest page rebuilt: 4483 trades since 2022-12-21
+Prices: 120 update, 1 missing
+No new session since 2026-12-21; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
