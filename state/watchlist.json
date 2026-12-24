@@ -4385,7 +4385,7 @@
    "entry": 41.5,
    "note": "17% FCF yield, 11% share shrink; base $60–80"
   },
-  "hold": false,
+  "hold": true,
   "pinned": true
  },
  "RNG": {
