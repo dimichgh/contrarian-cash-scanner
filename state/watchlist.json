@@ -239,7 +239,7 @@
   },
   "scan_rank": 129,
   "scanned": "2026-12-22",
-  "hold": true,
+  "hold": false,
   "missed_on": "2026-12-22"
  },
  "AGX": {
@@ -1724,7 +1724,7 @@
   },
   "scan_rank": 33,
   "scanned": "2026-12-22",
-  "hold": false
+  "hold": true
  },
  "EEFT": {
   "ticker": "EEFT",
@@ -4107,7 +4107,7 @@
    "entry": null,
    "note": "Buy zone $120–125 (not reached yet); target $180–200"
   },
-  "hold": false,
+  "hold": true,
   "name": "PepsiCo, Inc.",
   "sector": "Consumer Non-Durables",
   "thesis": {
@@ -4385,7 +4385,7 @@
    "entry": 41.5,
    "note": "17% FCF yield, 11% share shrink; base $60–80"
   },
-  "hold": true,
+  "hold": false,
   "pinned": true
  },
  "RNG": {
