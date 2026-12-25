@@ -1,11 +1,6 @@
 Breakout monitor · close of 2026-12-24 · engine v12
 
-5 new signals:
-▲ TRIGGERED (strong) PYPL $57.17: closed 0.1% above the 50-day average ($57.11), volume 0.3x its average; stop $53.56, target $63.08 · quality 91, readiness 84
-▲ TRIGGERED (strong) SFD $18.82: closed 0.3% above the 50-day average ($18.77), volume 0.3x its average; stop $17.69, target $20.66 · quality 86, readiness 79
-▲ TRIGGERED (strong) GNTX $20.10: closed 0.9% above the 50-day average ($19.92), volume 0.4x its average; stop $18.80, target $22.22 · quality 73, readiness 71
-◆ SETUP DOX $47.25: 3.2% under the trigger level $48.83 (50-day average), lows held 24 sessions; if it triggers there: stop $40.43, target $62.60 · readiness 24
-✕ FAILED SIG $96.73: breakout failed: stopped out at $96.73 (-14.6%) on 2026-12-24; now 12.2% under the $110.18 level · readiness 80
+No new session since the last run.
 
 Nearest the trigger: ZTS +4.4% vs $80.78 (readiness 86), PYPL +0.1% vs $57.11 (readiness 84), PEP +2.6% vs $138.29 (readiness 81), SONY +1.7% vs $26.12 (readiness 81), SFD +0.3% vs $18.77 (readiness 79), TLK +1.0% vs $11.48 (readiness 77), TDC -3.5% vs $33.93 (readiness 73), GTX +3.7% vs $21.78 (readiness 72)
 Highest readiness: CTSH 95 (retest), DLB 95 (basing), INTU 95 (basing), TAP 92 (basing), INFY 90 (basing), OTEX 87 (falling), ACN 86 (basing), ZTS 86 (triggered)
@@ -20,5 +15,6 @@ Trigger quality: AUC 0.545 on the held-out year's 2394 triggers; the 568 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 70: 11 hit target, 27 stopped out, 3 timed out, 29 open; closed ones averaged -1.4%.
 Prices: 120 update, 1 missing
+No new session since 2026-12-24; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
