@@ -2501,7 +2501,7 @@
   },
   "scan_rank": 32,
   "scanned": "2026-12-22",
-  "hold": false
+  "hold": true
  },
  "GSK": {
   "ticker": "GSK",
@@ -2974,7 +2974,7 @@
   },
   "scan_rank": 21,
   "scanned": "2026-12-22",
-  "hold": true
+  "hold": false
  },
  "LDOS": {
   "ticker": "LDOS",
@@ -4561,7 +4561,7 @@
   },
   "scan_rank": 51,
   "scanned": "2026-12-22",
-  "hold": false
+  "hold": true
  },
  "SHOO": {
   "ticker": "SHOO",
@@ -4629,7 +4629,7 @@
   },
   "scan_rank": 41,
   "scanned": "2026-12-22",
-  "hold": true
+  "hold": false
  },
  "SNDK": {
   "ticker": "SNDK",
