@@ -14,7 +14,7 @@ Engine: readiness AUC 0.533 on the held-out year (expert prior alone 0.498); tri
 Trigger quality: AUC 0.545 on the held-out year's 2394 triggers; the 568 at quality 67+ hit target 36% of the time (avg +1.2%) vs 33% for all of them.
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 31% hit target, 46% stopped, 23% timed out.
 Live triggers so far: 70: 11 hit target, 27 stopped out, 3 timed out, 29 open; closed ones averaged -1.4%.
-Prices: 120 update, 1 missing
+Prices: 119 update, 1 download, 1 missing
 No new session since 2026-12-24; alerts already sent
 
 DASHBOARD: skip
