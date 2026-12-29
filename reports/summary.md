@@ -1,13 +1,6 @@
 Breakout monitor · close of 2026-12-28 · engine v13
 
-7 new signals:
-▲ TRIGGERED (strong) LCII $97.71: closed 0.0% above the 50-day average ($97.67), volume 0.2x its average; stop $89.78, target $110.69 · quality 67, readiness 74
-△ TRIGGERED (weak: quality under the learned bar) LOGI $99.85: closed 0.0% above the 50-day average ($99.81), volume 0.3x its average; stop $89.63, target $116.57 · quality 57, readiness 71
-◆ SETUP AEO $19.38: 4.0% under the trigger level $20.19 (50-day average), lows held 75 sessions; if it triggers there: stop $18.21, target $23.42 · readiness 85
-◆ SETUP MAT $14.35: 3.7% under the trigger level $14.90 (50-day average), lows held 61 sessions; if it triggers there: stop $13.75, target $16.78 · readiness 85
-◆ SETUP BP $43.71: 3.3% under the trigger level $45.21 (50-day average), lows held 120 sessions; if it triggers there: stop $42.14, target $50.23 · readiness 76
-◆ SETUP UGP $5.64: 3.4% under the trigger level $5.84 (50-day average), lows held 120 sessions; if it triggers there: stop $5.18, target $6.92 · readiness 65
-● RUNNING SBLK $28.78: move confirmed: 5 sessions after the trigger, 3.7% above the $27.76 level (+3.6% from the entry), 50-day average falling 1.5%/2wk · readiness 77
+No new session since the last run.
 
 Nearest the trigger: SONY +1.0% vs $26.12 (readiness 86), ZTS +4.4% vs $80.78 (readiness 86), AEO -4.0% vs $20.19 (readiness 85), MAT -3.7% vs $14.90 (readiness 85), PEP +2.2% vs $138.29 (readiness 80), SFD +0.6% vs $18.77 (readiness 80), AA -3.0% vs $37.62 (readiness 79), LKQ -0.8% vs $19.28 (readiness 79)
 Highest readiness: DLB 95 (basing), INTU 94 (basing), BLKB 93 (basing), CTSH 93 (retest), INFY 91 (basing), TAP 91 (basing), OTEX 88 (falling), HUBS 86 (falling)
@@ -16,16 +9,12 @@ Open trades: LCII +0.0% in 0d (quality 67 strong, S&P +0.0%, best +0.0%; stop $8
 Closed this week: PYPL timed out +0.6% on Dec 23, LCII timed out -0.3% on Dec 24, VSNT hit target +12.1% on Dec 21, ZIM hit target +11.6% on Dec 21, SIG stopped out -14.6% on Dec 24
 
 Watchlist: 119 names · triggered 8 · setup 9 · target 10 · running 19 · retest 7 · basing 23 · failed 11 · falling 32
-Added: TKC, ABEV, BLKB
-Dropped: ADBE, BKNG, MBLY
 No price data: UDMY
 Engine: readiness AUC 0.518 on the held-out year (expert prior alone 0.501); trigger: close above the 50-day average, after 5+ of the prior 20 sessions below it; strong when trigger quality is 67+ — 31% reached their target before their stop vs 30% for any day (10375 past triggers)
 Trigger quality: AUC 0.535 on the held-out year's 2413 triggers; the 597 at quality 67+ hit target 36% of the time (avg +1.1%) vs 33% for all of them.
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 32% hit target, 46% stopped, 22% timed out.
 Live triggers so far: 72: 11 hit target, 27 stopped out, 3 timed out, 31 open; closed ones averaged -1.4%.
-Prices: 311 update, 21 download, 1 missing
-Engine re-fit: v12 → v13 (new weights)
-Trigger quality given to 1 earlier trade
-Backtest page rebuilt: 4493 trades since 2022-12-28
+Prices: 120 update, 1 missing
+No new session since 2026-12-28; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
