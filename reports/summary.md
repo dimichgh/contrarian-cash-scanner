@@ -1,14 +1,6 @@
 Breakout monitor · close of 2026-12-29 · engine v13
 
-8 new signals:
-◆ SETUP MPC $376.57: 3.5% under the trigger level $390.31 (50-day average), lows held 120 sessions; if it triggers there: stop $353.62, target $450.42 · readiness 82
-◆ SETUP TDC $32.72: 3.8% under the trigger level $34.01 (50-day average), lows held 120 sessions; if it triggers there: stop $31.02, target $38.91 · readiness 74
-◆ SETUP EQNR $39.73: 3.9% under the trigger level $41.33 (50-day average), lows held 120 sessions; if it triggers there: stop $37.82, target $47.07 · readiness 68
-◆ SETUP PARR $67.82: 0.7% under the trigger level $68.30 (50-day average), lows held 120 sessions; if it triggers there: stop $60.10, target $81.69 · readiness 63
-● RUNNING ZTS $82.64: move confirmed: 5 sessions after the trigger, 2.3% above the $80.78 level (+1.2% from the entry), 50-day average rising 1.7%/2wk · readiness 88
-● RUNNING SONY $26.40: move confirmed: 5 sessions after the trigger, 1.1% above the $26.12 level (+0.6% from the entry), 50-day average rising 1.3%/2wk · readiness 86
-● RUNNING TLK $11.52: move confirmed: 6 sessions after the trigger, 0.3% above the $11.48 level (-1.1% from the entry), 50-day average falling 2.0%/2wk · readiness 84
-● RUNNING GTX $22.08: move confirmed: 5 sessions after the trigger, 1.4% above the $21.78 level (-3.2% from the entry), 50-day average falling 3.4%/2wk · readiness 67
+No new session since the last run.
 
 Nearest the trigger: AEO -3.6% vs $20.22 (readiness 85), MPC -3.5% vs $390.31 (readiness 82), SFD +0.5% vs $18.77 (readiness 81), LKQ -0.3% vs $19.22 (readiness 80), PEP +2.6% vs $138.29 (readiness 80), DXC +0.1% vs $14.73 (readiness 78), GNTX +0.1% vs $19.92 (readiness 78), BP -1.8% vs $45.09 (readiness 77)
 Highest readiness: DLB 96 (basing), BLKB 95 (basing), INTU 94 (basing), CTSH 93 (retest), INFY 92 (basing), TAP 91 (basing), HUBS 88 (falling), LULU 88 (falling)
@@ -23,5 +15,6 @@ Trigger quality: AUC 0.535 on the held-out year's 2413 triggers; the 597 at qual
 Past triggers that hit target took a median 19 sessions (middle half 12–27); stops came in a median 13. 32% hit target, 46% stopped, 22% timed out.
 Live triggers so far: 72: 11 hit target, 27 stopped out, 3 timed out, 31 open; closed ones averaged -1.4%.
 Prices: 120 update, 1 missing
+No new session since 2026-12-29; alerts already sent
 
-DASHBOARD: publish
+DASHBOARD: skip
