@@ -827,7 +827,7 @@
   },
   "scan_rank": 15,
   "scanned": "2026-12-29",
-  "hold": true
+  "hold": false
  },
  "CHKP": {
   "ticker": "CHKP",
@@ -2190,7 +2190,7 @@
   },
   "scan_rank": 161,
   "scanned": "2026-12-29",
-  "hold": true,
+  "hold": false,
   "missed_on": "2026-12-29"
  },
  "FSLR": {
@@ -3777,7 +3777,7 @@
   },
   "scan_rank": 40,
   "scanned": "2026-12-29",
-  "hold": true
+  "hold": false
  },
  "OSK": {
   "ticker": "OSK",
@@ -5641,7 +5641,7 @@
   },
   "scan_rank": null,
   "scanned": "2026-12-22",
-  "hold": true,
+  "hold": false,
   "dropped": "2026-11-24",
   "readded": "2026-12-01",
   "missed_on": "2026-12-29"
