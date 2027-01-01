@@ -5573,7 +5573,7 @@
   },
   "scan_rank": 66,
   "scanned": "2026-12-29",
-  "hold": false
+  "hold": true
  },
  "YUMC": {
   "ticker": "YUMC",
